@@ -18,7 +18,7 @@
 
 
 
-* Reveal intentions: `fileName` is better f; `maxPugs` is better than `pugs`.
+* Reveal intentions: `fileName` is better `f`; `maxPugs` is better than `pugs`.
 
 * Make distinctions: `moneyInDollars` is better than `money`.
 
