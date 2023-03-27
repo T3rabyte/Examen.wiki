@@ -1,3 +1,23 @@
+| name           |   | convention                                                                                                       |   |   |
+|----------------|---|------------------------------------------------------------------------------------------------------------------|---|---|
+| class name     |   | should start with uppercase letter and be a noun e.g. `String`, `Color`, `Button`, `System`, `Thread` etc.       |   |   |
+| interface name |   | should start with uppercase letter and be an adjective e.g. `Runnable`, `Remote`, `ActionListener` etc.          |   |   |
+| method name    |   | should start with lowercase letter and be a verb e.g. `actionPerformed()`, `main()`, `print()`, `println()` etc. |   |   |
+| variable name  |   | should start with lowercase letter e.g. `firstName`, `orderNumber` etc.                                          |   |   |
+| package name   |   | should be in lowercase e.g. `java`, `lang`, `sql`, `util` etc.                                                   |   |   |
+| constants name |   | should be in uppercase e.g. `RED`, `YELLOW`, `MAX_PRIORITY` etc.                                                 |   |   |
+
+
+
+
+
+
+
+
+
+
+
+
 * Reveal intentions: `fileName` is better f; `maxPugs` is better than `pugs`.
 
 * Make distinctions: `moneyInDollars` is better than `money`.
@@ -19,3 +39,5 @@
 * Plurals for containers: `fruitNames` is better than `fruit` for an array of fruit names.
 
 * Describe content rather than presentational aspects: in CSS, for example, `main-section` is better than `middle-left-and-then-a-little-lower` as identifier name.
+
+* Use Camel case
