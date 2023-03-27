@@ -26,7 +26,7 @@
 
 * Easy to pronounce: `timeStamp` is better than `ts`.
 
-* Verbs for functions: `getName()` and `isPosted()` are good; `hasWeight()` or `isMale()` when boolean values are returned; `toDollars()` for conversions.
+* Verbs for functions: `GetName()` and `IsPosted()` are good; `HasWeight()` or `IsMale()` when boolean values are returned; `ToDollars()` for conversions.
 
 * One word, one concept: `fetch`, `retrieve`, `get all` imply the same thing: use one of them consistently.
 
