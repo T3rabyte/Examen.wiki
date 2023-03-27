@@ -1,11 +1,11 @@
-| name           |   | convention                                                                                                       |
-|----------------|---|------------------------------------------------------------------------------------------------------------------|
-| class name     |   | should start with uppercase letter and be a noun e.g. `String`, `Color`, `Button`, `System`, `Thread` etc.       |
-| interface name |   | should start with uppercase letter and be an adjective e.g. `Runnable`, `Remote`, `ActionListener` etc.          |
-| method name    |   | should start with uppercase letter and be a verb e.g. `ActionPerformed()`, `Main()`, `Print()`, `Println()` etc. |
-| variable name  |   | should start with lowercase letter e.g. `firstName`, `orderNumber` etc.                                          |
-| package name   |   | should be in lowercase e.g. `java`, `lang`, `sql`, `util` etc.                                                   |
-| constants name |   | should be in uppercase e.g. `RED`, `YELLOW`, `MAX_PRIORITY` etc.                                                 |                                              |   |   |
+| name           |   | convention                                                                                                                      |
+|----------------|---|---------------------------------------------------------------------------------------------------------------------------------|
+| class name     |   | should start with uppercase letter, be 1 noun with optional adjective and imply its purpose e.g. `Minigame`, `SingingFrogs` etc.|
+| interface name |   | should start with uppercase letter and be an adjective e.g. `Runnable`, `Remote`, `ActionListener` etc.                         |
+| method name    |   | should start with uppercase letter and be a verb e.g. `ActionPerformed()`, `Main()`, `Print()`, `Println()` etc.                |
+| variable name  |   | should start with lowercase letter e.g. `firstName`, `orderNumber` etc.                                                         |
+| package name   |   | should be in lowercase e.g. `java`, `lang`, `sql`, `util` etc.                                                                  |
+| constants name |   | should be in uppercase e.g. `RED`, `YELLOW`, `MAX_PRIORITY` etc.                                                                |                                              |   |   |
 
 
 
