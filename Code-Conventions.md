@@ -33,7 +33,7 @@
 
 * Use shortforms judiciously: `PremiumCust` may be used over `PremiumCustomer` to emphasize "Premium"; but `fn` is not a good substitute for `fileName`.
 
-* Describe content rather than storage: `user_info` is better than `user_list`.
+* Describe content and storage: `userInfoList` is better than `userInfo`.
 
 * Plurals for containers: `fruitNames` is better than `fruit` for an array of fruit names.
 
