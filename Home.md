@@ -52,4 +52,25 @@ For detailed technical information, refer to the [Technical Design](https://chat
 ## Installation and Setup
 To install and set up the "ACCESS DENIED" game, follow these steps:
 
-download the exe from [GitHub](https://chat.openai.com/link-to-github-repository) or download the game package from the [official website](https://chat.openai.com/link-to-official-website). Or for development Clone the game repository and Open the game project in Unity [version X.X.X].
+- download the exe from [GitHub](https://chat.openai.com/link-to-github-repository) or download the game package from the [official website](https://chat.openai.com/link-to-official-website).
+- Follow the on-screen instructions to navigate the game and start playing. 
+
+- for development Clone the game repository and Open the game project in Unity [version X.X.X].
+- Ensure that the required dependencies and plugins are properly installed.
+- Configure the development environment to support Unity game development.
+- Open the project in the development environment and build/run the game.
+- Follow the on-screen instructions to navigate the game and start playing.
+
+For more detailed instructions, please refer to the [Installation Guide](https://chat.openai.com/link-to-installation-guide) in the game repository.
+
+## Troubleshooting
+If you encounter any issues or need assistance with the "ACCESS DENIED" game, please refer to the following resources:
+
+- The [Troubleshooting](https://chat.openai.com/link-to-troubleshooting-page) page in the wiki provides a list of common issues and their solutions.
+- For additional support, you can reach out to the development team by [contacting us](https://chat.openai.com/link-to-contact-page).
+
+## Contributing
+We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://chat.openai.com/link-to-contributing-guide) in the game repository.
+
+## License
+"ACCESS DENIED" is released under the [MIT License](https://chat.openai.com/link-to-license-file). Please review the license terms and conditions for usage and distribution of the game.
