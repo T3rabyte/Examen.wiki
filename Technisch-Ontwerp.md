@@ -23,7 +23,7 @@ The game will follow a component-based architecture within the Unity game engine
 - **Scene Management:** Utilized to manage different game screens, such as the main menu, gameplay, and game over screens.
 - **Unity Events:** Used for inter-component communication and triggering specific actions based on player inputs or game events.
 
-## Multiplayer Mode (Potential Future Enhancement)
+### Multiplayer Mode (Potential Future Enhancement)
 
 - **Photon Unity Networking:** Incorporates the Photon Unity Networking (PUN) framework for implementing multiplayer functionality.
 - **Network Manager:** Manages the network connections, player synchronization, and game state in a multiplayer environment.
