@@ -9,8 +9,8 @@ Welcome to the wiki page for "ACCESS DENIED". This page serves as a centralized 
 - [Technical Specifications](https://github.com/T3rabyte/Examen/wiki#technical-specifications)
 - [Installation and Setup](https://github.com/T3rabyte/Examen/wiki#installation-and-setup)
 - [Troubleshooting](https://github.com/T3rabyte/Examen/wiki#troubleshooting)
-- [Contributing](https://chat.openai.com/#contributing)
-- [License](https://chat.openai.com/#license)
+- [Contributing](https://github.com/T3rabyte/Examen/wiki#contributing)
+- [License](https://github.com/T3rabyte/Examen/wiki#license)
 
 ## Introduction
 
