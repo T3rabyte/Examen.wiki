@@ -1,4 +1,4 @@
-# Technical Design - ACCESS DENIED Game
+# Technical Design - ACCESS DENIED
 ## Project Overview
 
 ACCESS DENIED is a cybersecurity awareness game developed in Unity using C#. The game aims to raise awareness about cybersecurity by simulating real-life scenarios and presenting interactive challenges to players. Players will engage in a series of tasks, including answering true or false questions, managing emails, and facing consequences for incorrect answers. The game also incorporates a point system, a timer, and the potential for multiplayer functionality.
