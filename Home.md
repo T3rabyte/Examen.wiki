@@ -40,19 +40,19 @@ The development of "ACCESS DENIED" involves the use of the Unity game engine and
 - **Scene Management:** Unity's scene management features enable the organization of different game screens, such as the main menu, gameplay, and game over screens.
 - **Multiplayer Development:** The potential future implementation of multiplayer mode will involve utilizing the Photon Unity Networking (PUN) framework for network synchronization and player interactions.
 
-For detailed technical information, refer to the [Technical Design](https://chat.openai.com/link-to-technical-design-page) document.
+For detailed technical information, refer to the [Technical Design](https://github.com/T3rabyte/Examen/wiki/Technisch-Ontwerp) document.
 
 ## Technical Specifications
 
 - **Unity Game Engine:** [Version X.X.X]
 - **Programming Language:** C#
-- **Development Environment:** [Your preferred development environment]
-- **Version Control:** Git ([GitHub](https://chat.openai.com/link-to-github-repository), GitLab, or Bitbucket)
+- **Development Environment:** Visual Studio code
+- **Version Control:** Git ([GitHub](https://github.com/T3rabyte/Examen), GitLab, or Bitbucket)
 
 ## Installation and Setup
 To install and set up the "ACCESS DENIED" game, follow these steps:
 
-- download the exe from [GitHub](https://chat.openai.com/link-to-github-repository) or download the game package from the [official website](https://chat.openai.com/link-to-official-website).
+- download the exe from [GitHub](https://github.com/T3rabyte/Examen/releases/tag/stable) or download the game package from the [official website](https://github.com/T3rabyte/Examen/releases/tag/stable).
 - Follow the on-screen instructions to navigate the game and start playing. 
 
 - for development Clone the game repository and Open the game project in Unity [version X.X.X].
@@ -61,16 +61,14 @@ To install and set up the "ACCESS DENIED" game, follow these steps:
 - Open the project in the development environment and build/run the game.
 - Follow the on-screen instructions to navigate the game and start playing.
 
-For more detailed instructions, please refer to the [Installation Guide](https://chat.openai.com/link-to-installation-guide) in the game repository.
-
 ## Troubleshooting
 If you encounter any issues or need assistance with the "ACCESS DENIED" game, please refer to the following resources:
 
-- The [Troubleshooting](https://chat.openai.com/link-to-troubleshooting-page) page in the wiki provides a list of common issues and their solutions.
-- For additional support, you can reach out to the development team by [contacting us](https://chat.openai.com/link-to-contact-page).
+- The [Troubleshooting](https://github.com/T3rabyte/Examen/issues) page in the wiki provides a list of common issues and their solutions.
+- For additional support, you can reach out to the development team by [contacting us](https://github.com/T3rabyte/Examen/issues).
 
 ## Contributing
-We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://chat.openai.com/link-to-contributing-guide) in the game repository.
+We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/issues) in the game repository.
 
 ## License
-"ACCESS DENIED" is released under the [MIT License](https://chat.openai.com/link-to-license-file). Please review the license terms and conditions for usage and distribution of the game.
+"ACCESS DENIED" is released under the [MIT License](https://github.com/T3rabyte/Examen/blob/main/LICENSE). Please review the license terms and conditions for usage and distribution of the game.
