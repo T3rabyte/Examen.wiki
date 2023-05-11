@@ -1,7 +1,7 @@
 # Functional Design - ACCESS DENIED
 ## Overview
 
-The ACCESS DENIED is designed to educate players about cybersecurity practices through interactive gameplay. The game aims to raise awareness within the Municipality of Amsterdam by simulating real-life cybersecurity scenarios. Players will face challenges, such as answering true or false questions and managing emails, while earning points for correct actions. Incorrect answers will result in consequences, such as screen freezing or popups. The game will also include a countdown timer, and there is a possibility of adding multiplayer functionality in the future.
+ACCESS DENIED is designed to educate players about cybersecurity practices through interactive gameplay. The game aims to raise awareness within the Municipality of Amsterdam by simulating real-life cybersecurity scenarios. Players will face challenges, such as answering true or false questions and managing emails, while earning points for correct actions. Incorrect answers will result in consequences, such as screen freezing or popups. The game will also include a countdown timer, and there is a possibility of adding multiplayer functionality in the future.
 
 ## User Interface
 The user interface (UI) will consist of the following components:
