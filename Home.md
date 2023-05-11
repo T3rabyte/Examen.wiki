@@ -3,12 +3,12 @@
 Welcome to the wiki page for "ACCESS DENIED". This page serves as a centralized knowledge base for the game, providing information about its concept, gameplay, development, and other relevant details.
 
 ## Table of Contents
-- [Introduction](https://chat.openai.com/#introduction)
-- [Gameplay](https://chat.openai.com/#gameplay)
-- [Development](https://chat.openai.com/#development)
-- [Technical Specifications](https://chat.openai.com/#technical-specifications)
-- [Installation and Setup](https://chat.openai.com/#installation-and-setup)
-- [Troubleshooting](https://chat.openai.com/#troubleshooting)
+- [Introduction](https://github.com/T3rabyte/Examen/wiki#introduction)
+- [Gameplay](https://github.com/T3rabyte/Examen/wiki#gameplay)
+- [Development](https://github.com/T3rabyte/Examen/wiki#development)
+- [Technical Specifications](https://github.com/T3rabyte/Examen/wiki#technical-specifications)
+- [Installation and Setup](https://github.com/T3rabyte/Examen/wiki#installation-and-setup)
+- [Troubleshooting](https://github.com/T3rabyte/Examen/wiki#troubleshooting)
 - [Contributing](https://chat.openai.com/#contributing)
 - [License](https://chat.openai.com/#license)
 
