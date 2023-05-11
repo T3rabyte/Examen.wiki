@@ -68,7 +68,7 @@ If you encounter any issues or need assistance with the "ACCESS DENIED" game, pl
 - For additional support, you can reach out to the development team by [contacting us](https://github.com/T3rabyte/Examen/issues).
 
 ## Contributing
-We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/issues) in the game repository.
+We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/blob/main/CONTRIBUTING.md) in the game repository.
 
 ## License
 "ACCESS DENIED" is released under the [MIT License](https://github.com/T3rabyte/Examen/blob/main/LICENSE). Please review the license terms and conditions for usage and distribution of the game.
