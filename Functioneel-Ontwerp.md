@@ -41,6 +41,3 @@ The game will be developed as a desktop application using the following technolo
 - Database: JSON for storing the questions and emails
 - Additional libraries or frameworks for UI design, animations, and sound effects
 - The project will be hosted on a web server and made accessible via a download page.
-
-## Conclusion
-The functional
