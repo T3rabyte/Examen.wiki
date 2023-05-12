@@ -44,7 +44,7 @@ For detailed technical information, refer to the [Technical Design](https://gith
 
 ## Technical Specifications
 
-- **Unity Game Engine:** [Version X.X.X]
+- **Unity Game Engine:** [Version 2022.2.6f1]
 - **Programming Language:** C#
 - **Development Environment:** Visual Studio code
 - **Version Control:** Git ([GitHub](https://github.com/T3rabyte/Examen), GitLab, or Bitbucket)
