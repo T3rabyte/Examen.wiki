@@ -32,7 +32,7 @@ The game will follow a component-based architecture within the Unity game engine
 
 ## Development Environment and Tools
 
-- **Unity Game Engine:** Version [X.X.X]
+- **Unity Game Engine:** Version [2022.2.6f1]
 - **C# IDE:** Visual Studio Code
 - **Version Control:** Git (GitHub, GitLab, or Bitbucket)
 
