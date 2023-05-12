@@ -14,7 +14,7 @@ Welcome to the wiki page for "ACCESS DENIED". This page serves as a centralized 
 
 ## Introduction
 
-"ACCESS DENIED" is a cybersecurity awareness game developed on behalf of the Municipality of Amsterdam. The game aims to educate players about cybersecurity best practices through interactive challenges and simulated real-life scenarios. By playing the game, users can enhance their knowledge of cybersecurity threats, develop critical thinking skills, and learn how to make secure decisions in various situations.
+ACCESS DENIED is a cybersecurity awareness game developed on behalf of the Municipality of Amsterdam. The game aims to educate players about cybersecurity best practices through interactive challenges and simulated real-life scenarios. By playing the game, users can enhance their knowledge of cybersecurity threats, develop critical thinking skills, and learn how to make secure decisions in various situations.
 
 ## Gameplay
 
@@ -32,7 +32,7 @@ The gameplay in "ACCESS DENIED" revolves around a series of tasks that players m
 
 ## Development
 
-The development of "ACCESS DENIED" involves the use of the Unity game engine and C# scripting language. The following development aspects are crucial to the project:
+The development of ACCESS DENIED involves the use of the Unity game engine and C# scripting language. The following development aspects are crucial to the project:
 
 - **Architecture:** The game follows a component-based architecture, utilizing Unity's game object and component system.
 - **Code Organization:** C# scripts are employed to implement game logic, input handling, and communication between components.
@@ -50,25 +50,25 @@ For detailed technical information, refer to the [Technical Design](https://gith
 - **Version Control:** Git ([GitHub](https://github.com/T3rabyte/Examen), GitLab, or Bitbucket)
 
 ## Installation and Setup
-To install and set up the "ACCESS DENIED" game, follow these steps:
+To install and set up ACCESS DENIED , follow these steps:
 
 - download the exe from [GitHub](https://github.com/T3rabyte/Examen/releases/tag/stable) or download the game package from the [official website](https://github.com/T3rabyte/Examen/releases/tag/stable).
 - Follow the on-screen instructions to navigate the game and start playing. 
 
-- for development Clone the game repository and Open the game project in Unity [version X.X.X].
+- for development Clone the game repository and Open the game project in Unity [version 2022.2.6f1].
 - Ensure that the required dependencies and plugins are properly installed.
 - Configure the development environment to support Unity game development.
 - Open the project in the development environment and build/run the game.
 - Follow the on-screen instructions to navigate the game and start playing.
 
 ## Troubleshooting
-If you encounter any issues or need assistance with the "ACCESS DENIED" game, please refer to the following resources:
+If you encounter any issues or need assistance with the ACCESS DENIED game, please refer to the following resources:
 
 - The [Troubleshooting](https://github.com/T3rabyte/Examen/issues) page in the wiki provides a list of common issues and their solutions.
 - For additional support, you can reach out to the development team by [contacting us](https://github.com/T3rabyte/Examen/issues).
 
 ## Contributing
-We welcome contributions to improve and enhance the "ACCESS DENIED" game. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/blob/main/CONTRIBUTING.md) in the game repository.
+We welcome contributions to improve and enhance ACCESS DENIED. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/blob/main/CONTRIBUTING.md) in the game repository.
 
 ## License
-"ACCESS DENIED" is released under the [MIT License](https://github.com/T3rabyte/Examen/blob/main/LICENSE). Please review the license terms and conditions for usage and distribution of the game.
+ACCESS DENIED is released under the [MIT License](https://github.com/T3rabyte/Examen/blob/main/LICENSE). Please review the license terms and conditions for usage and distribution of the game.
