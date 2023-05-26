@@ -1,51 +1,28 @@
 # Technical Design - ACCESS DENIED
-## Project Overview
-
-ACCESS DENIED is a cybersecurity awareness game developed in Unity using C#. The game aims to raise awareness about cybersecurity by simulating real-life scenarios and presenting interactive challenges to players. Players will engage in a series of tasks, including answering true or false questions, managing emails, and facing consequences for incorrect answers. The game also incorporates a point system, a timer, and the potential for multiplayer functionality.
-
 ## Architecture
+Voor het originele concept van de game zouden 2 vr-headsets de game runnen en met elkaar praten over een netwerk voor het multiplayer aspect. Daarvoor hebben we onderzoek gedaan naar verschillende netwerk oplossingen. Er is gekeken naar oplossingen zoals Mirror, Photon Fusion, Netcode for GameObjects + Relay en Photon Pun 2. Er is uiteindelijk gekozen voor Fish-Net. Er is voor Fish-Net gekozen omdat het een betrouwbare, Makkelijk te gebruiken en flexibele peer-to-peer instantie op kan zetten en daarnaast ook gratis is. Precies het gene wat past binnen ons originele ontwerp. Na feedback van de klant stapte we echter weg van vr-headsets en veranderde ons plan naar een game waarbij meerdere spelers tegelijk elkaar konden vinden en potjes van onze game te spelen. Dit was echter niet meer haalbaaar met Fish-Net. Daarom is later overgestapt naar Unity's Lobby voor het lobby gedeelte en Netcode for GameObjects + Unity's Relay. Deze keuze is gemaakt omdat Lobby een vertrouwde service bied die ons makkelijk in staat stelt een lobby systeem op te zetten. Ook kan deze service voor enige tijd gebruit worden per maand zonder er voor te hoeven betalen. De keuze voor Netcode en Relay werdt vooral gemaakt door de eenvoudige intergratie die het heeft met Lobby. Ook deze service kan voor enige tijd gebruikt worden zonder er voor te hoeven betalen. 
 
-The game will follow a component-based architecture within the Unity game engine. Key components and technologies used in the development of the game include:
+De game volgt een op componenten gebaseerde architectuur binnen de Unity-game-engine. De belangrijkste componenten en technologieën die bij de ontwikkeling van het spel zijn gebruikt, zijn onder meer:
 
-### Game Objects and Components
+### Spelobjecten en -componenten
 
-- **Player:** Represents the player character in the game.
-- **Question Manager:** Handles the generation and presentation of true or false questions.
-- **Email Manager:** Manages the virtual inbox, email content, and actions (forwarding or deleting emails).
-- **Score Manager:** Tracks and updates the player's score based on correct answers and successful email management.
-- **Timer:** Manages the countdown timer for the game.
-- **UI Manager:** Controls the user interface elements and provides feedback on player actions and game progress.
+- **Speler:** Vertegenwoordigt het personage van de speler in het spel.
+- **Vragenbeheerder:** Behandelt het genereren en presenteren van waar of onwaar vragen.
+- **E-mailbeheer:** beheert de virtuele inbox, e-mailinhoud en acties (e-mails doorsturen of verwijderen).
+- **Score Manager:** Houdt de score van de speler bij en werkt deze bij op basis van correcte antwoorden en succesvol e-mailbeheer.
+- **Timer:** beheert de afteltimer voor het spel.
+- **UI Manager:** Beheert de elementen van de gebruikersinterface en geeft feedback over de acties van spelers en de voortgang van het spel.
 
-### Scripting and Code Organization
+### Scripting en codeorganisatie
 
-- **C# Scripts:** Utilized for game logic, input handling, and communication between components.
-- **Scriptable Objects:** Used to store and manage game data, such as question banks, email contents, and consequences.
-- **Scene Management:** Utilized to manage different game screens, such as the main menu, gameplay, and game over screens.
-- **Unity Events:** Used for inter-component communication and triggering specific actions based on player inputs or game events.
+- **C#-scripts:** gebruikt voor spellogica, invoerverwerking en communicatie tussen componenten.
+- **Scriptbare objecten:** gebruikt om spelgegevens op te slaan en te beheren, zoals vragenbanken, e-mailinhoud en gevolgen.
+- **Scènebeheer:** Wordt gebruikt om verschillende gameschermen te beheren, zoals het hoofdmenu, gameplay en game-over-schermen.
+- **Unity-evenementen:** gebruikt voor communicatie tussen componenten en het activeren van specifieke acties op basis van spelerinvoer of spelgebeurtenissen.
 
-### Multiplayer Mode (Potential Future Enhancement)
+## Ontwikkelomgeving en tools
 
-- **Photon Unity Networking:** Incorporates the Photon Unity Networking (PUN) framework for implementing multiplayer functionality.
-- **Network Manager:** Manages the network connections, player synchronization, and game state in a multiplayer environment.
-- **Player Roles:** Defines the roles of players (e.g., hacker and defender) and their respective actions and objectives.
-- **Networking Events:** Implements networked events for communication between players and synchronization of game elements.
-
-## Development Environment and Tools
-
-- **Unity Game Engine:** Version [2022.2.6f1]
-- **C# IDE:** Visual Studio Code
-- **JSON IDE:** Visual Studio Code
-- **Version Control:** Git (GitHub, GitLab, or Bitbucket)
-
-## Next Steps
-
-- Design the game mechanics and user interface.
-- Create the game objects, components, and scripts.
-- Implement the true or false question system using the Question Manager component.
-- Develop the email management functionality using the Email Manager component.
-- Integrate the Score Manager component to track and update the player's score.
-- Implement the Timer component to manage the countdown timer.
-- Create the UI elements and wire them up with the UI Manager component.
-- Design and implement consequences for incorrect answers and email mismanagement.
-- Test and debug the game functionality to ensure smooth gameplay.
-- Prepare for potential future enhancements, such as implementing multiplayer mode using Photon Unity Networking.
+- **Unity Game Engine:** Versie [2022.2.6f1]
+- **C# IDE:** Visual Studio-code
+- **JSON IDE:** Visual Studio-code
+- **Versiebeheer:** Git (GitHub)
