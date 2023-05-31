@@ -40,7 +40,8 @@ Negative Feedback:
 * no feedback on as to why what they chose was wrong
 
 conclusion: 
-leave the way that you don't have to do both monitors but can complete the game by focusing on only one and leaving multi tasking to more experienced players. Add some feedback explaining why an incorrect answer was incorrect. \
-maybe increase the time but requires further testing. \
-add a tutorial mode or use the tips system to become a sort of tutorial where the objective and things to do are told over the phone (think of five nights at freddy's). \
-maybe change the "afwijzen" text to a button that closes the popup too.
+> leave the way that you don't have to do both monitors but can complete the game by focusing on only one and leaving multi tasking to more experienced players. 
+> Add some feedback explaining why an incorrect answer was incorrect. \
+> maybe increase the time but requires further testing. \
+> add a tutorial mode or use the tips system to become a sort of tutorial where the objective and things to do are told over the phone (think of five nights at freddy's). \
+> maybe change the "afwijzen" text to a button that closes the popup too.
