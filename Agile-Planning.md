@@ -8,6 +8,8 @@ The goal of this project is to develop a game that raises awareness about cybers
 
 ## Sprint Planning
 ### Sprint Goals
+Each sprint has a goal, following are some examples:
+
 - Develop the basic game mechanics and user interface
 - Implement the true or false question system
 - Integrate the email management functionality
@@ -16,6 +18,8 @@ The goal of this project is to develop a game that raises awareness about cybers
 - Prepare for the possibility of adding multiplayer functionality in the future
 
 ### User Stories
+
+To know what needs to be done make userstories. following are some examples on how to do this:
 
 - As a player, I want to be able to answer true or false questions to test my knowledge of cybersecurity.
 - As a player, I want to receive feedback on whether my answers are correct or incorrect.
