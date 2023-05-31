@@ -98,13 +98,15 @@ In this window the player will be able to enter a lobby code to join or create t
 * Name
 * Create
 * return
+* close game
 
 
 ## Lobby details popup
-here the player will be able to enter their lobby name and set it to private if they wish
+Here the player will be able to enter their lobby name and set it to private if they wish.
 * terug
 * private/unprivate
 * room name
+* close game
 
 ## Team select
 In this window the player will be able to select the team they wish to be on. once the player has selected a team they can click on the start game button. The player can also use the Return button to go back to the lobby create/join screen
@@ -113,6 +115,11 @@ In this window the player will be able to select the team they wish to be on. on
 * Employee
 * return
 * start game
+
+## Close game confirmation
+This screen asks the player if they are sure they wish to close the game.
+* yes
+* no
 
 ## In-Game
 #### this will help the player see where they are looking at
