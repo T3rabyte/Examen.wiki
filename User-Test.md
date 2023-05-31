@@ -46,3 +46,53 @@ conclusion:
 - maybe increase the time but requires further testing. \
 - add a tutorial mode or use the tips system to become a sort of tutorial where the objective and things to do are told over the phone (think of five nights at freddy's). \
 - maybe change the "afwijzen" text to a button that closes the popup too.
+
+### User Test by Miguel
+- Name tester: EJ
+- Date: 30-04-2023, 21:18
+- Version: 1.0.0
+
+>tester was given no prior experience or context on the game
+
+
+
+Positive Feedback:
+
+* Looks were really good
+* simple compact game
+* Gameplay loop was approved by user
+* liked the phone
+* liked the antivirus installer
+
+Negative Feedback:
+
+* not immediately clear what to do
+* no feedback on as to why what they chose was wrong
+
+conclusion: 
+
+
+### User Test by Miguel
+- Name tester: Eva
+- Date: 30-04-2023, 21:18
+- Version: 1.0.0
+
+>tester was given no prior experience or context on the game
+
+
+
+
+Positive Feedback:
+
+* Looks were really good
+* simple compact game
+* Gameplay loop was approved by user
+* liked the phone
+* liked the antivirus installer
+
+Negative Feedback:
+
+* not immediately clear what to do
+* no feedback on as to why what they chose was wrong
+
+conclusion: 
