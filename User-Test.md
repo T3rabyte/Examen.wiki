@@ -1,16 +1,18 @@
 # Details
 When adding a usertest to this page, include the following elements:
 
-Name of Person taking test.
-Name of Tester.
-Date and time
-Version of the testing game.
-Positive Feedback.
-Negative Feedback.
-User-Tests
-User-Test by Diego
-Name tester: Victor
-Date: 27-04-2023, 17:48
+- Name of Person taking test.
+- Name of Tester.
+- Date and time
+- Version of the testing game.
+- Positive Feedback.
+- Negative Feedback.
+
+## User-Tests
+
+User-Test by Miguel
+Name tester: Dylan
+Date: 30-04-2023, 21:15
 Version: 1.0.0
 
 The first impression of the game that it is very futuristic and modern, there is not much found that makes it a game for marine, but this is only the main screen; further improvements will be made. Every menu looks good and works as it should and is loud and clear to the user.
@@ -21,14 +23,15 @@ After playing for 3 minutes it was not clear when the player was supposed to att
 
 Positive Feedback:
 
-Looks were really good, nice textures for the first version
-Mechanics worked as intended en were well made
-Gameplay idea was approved by user
-User Interface was loud and clear.
+* Looks were really good, nice textures for the first version
+* Mechanics worked as intended en were well made
+* Gameplay idea was approved by user
+* User Interface was loud and clear.
+
 Negative Feedback:
 
-Gameplay was in first fase, so bugs were found.
-Placeholder art.
-No win condition.
-No sound effects.
-The user interface was the same throughout the whole game, use more diversity.
+* Gameplay was in first fase, so bugs were found.
+* Placeholder art.
+* No win condition.
+* No sound effects.
+* The user interface was the same throughout the whole game, use more diversity.
