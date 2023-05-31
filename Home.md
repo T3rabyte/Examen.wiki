@@ -6,7 +6,7 @@
 ## Project Documentation
 * [🌫 Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [📝 Notule](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
-* [🖥 Code Conventions](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
+* [🖥 Code Conventions](https://github.com/T3rabyte/Examen/wiki/Code-Conventions)
 * [🗓 Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
 * [📜 Pipeline](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
 * [🕹 User Test](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
