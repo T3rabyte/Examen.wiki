@@ -37,6 +37,8 @@ The core gameplay focuses on combining educational elements with interactive gam
 
 * Quiz Gameplay: Players engage in quizzes presented as emails and a simulated work environment. They need to explore the room, click on different monitors, and interact with objects to answer questions related to cybersecurity risks and data breaches.
 
+* Feedback: if the player makes a mistake they will get feedback on as to why what they selected was wrong
+
 * Exploration and Interaction: The game allows players to explore a room, interact with different elements, such as monitors, phones, and laptops, to gather information, receive tips, and adjust privacy settings. Clicking on objects triggers actions and reveals important details.
 
 * Problem-Solving: The gameplay involves answering questions related to cybersecurity and data privacy. Players must apply their knowledge (gained through playing the game) and critical thinking to progress through the game and successfully complete tasks.
@@ -86,7 +88,7 @@ graph TD;
 This will be the very first screen the player will see, from here they can navigate throughout the screen.
 
 ### Gamemodes
-This will be where the player can select which game mode they want to do.
+This will be where the player can select which game mode they want to do. The tutorial game mode will guide the player through the basics of the game so they are up to speed when they wish to play the full game in the unguided single player mode.
 
 * Tutorial
 * Single Player
@@ -126,7 +128,7 @@ This screen asks the player if they are sure they wish to close the game.
 crosshair
 
 ## Functional UI
-This will be the player's most interacted element
+This will be the player's most interacted element. True(forward) and false(delete) buttons will be used to answer the quiz. the antivirus will be used to thwart the hacker's attacks by decreasing the chance of getting punished (popup) for a wrong answer. The feedback will ensure the player will learn from their mistake and realise why the answer they chose was wrong.
 
 * quiz
     * true and false buttons
