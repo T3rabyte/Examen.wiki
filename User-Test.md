@@ -49,7 +49,7 @@ conclusion:
 
 ### User Test by Miguel
 - Name tester: EJ
-- Date: 30-04-2023, 21:18
+- Date: 31-05-2023, 19:30
 - Version: 1.0.0
 
 >tester was given no prior experience or context on the game
@@ -74,7 +74,7 @@ conclusion:
 
 ### User Test by Miguel
 - Name tester: Eva
-- Date: 30-04-2023, 21:18
+- Date: 31-05-2023, 19:50
 - Version: 1.0.0
 
 >tester was given no prior experience or context on the game
