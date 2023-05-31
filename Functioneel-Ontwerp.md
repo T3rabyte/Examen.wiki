@@ -29,7 +29,7 @@ Team
 # Description of functions
 ## Core Gameplay
 
-The core gameplay of Warship will be made of Tasks. There will be Two quizzes that the player can choose from (doing both makes it easier to win but only one is required to win) to complete.
+The core gameplay of ACCESS DENIED will be made of Tasks. There will be Two quizzes that the player can choose from (doing both makes it easier to win but only one is required to win) to complete.
 
 The core gameplay focuses on combining educational elements with interactive gameplay mechanics, where players must navigate through tasks and quizzes to foster cybersecurity awareness and protect personal data.
 
