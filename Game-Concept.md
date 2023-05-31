@@ -28,3 +28,6 @@
 * Focus on Data Breaches and Personal Data: The game aims to raise awareness about cybersecurity risks and the importance of protecting personal information. It provides insights into the consequences of data breaches and offers practical tips to enhance data privacy.
 
 * Serious Purpose and Advergame Elements: The game serves as an advergame, combining entertainment with a serious purpose of educating players about cybersecurity. It aims to promote awareness and understanding of online security threats and best practices.
+
+## Platform
+* PC is the platform we chose due to time constraints, making development easier, easier for them to put on their work environment to give the employees access to it, and the fact that we researched and found out most of the employees of Municipality of Amsterdam have experience with at least the basic operation of a PC.
