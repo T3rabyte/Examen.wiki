@@ -24,7 +24,7 @@
 * TestFootage van goed te analyseren Usability test
 * Notulen: Daily Stand-up / stand-down
 # Kerntaak 3
-* 3.1 Optimalizeert het product
+ 3.1 Optimalizeert het product
 * Voltooide Userstoriues gelabelled als optimalizatie
 3.2 Levert een product op
 * Voltooide Usertstory over de oplevering van het product
