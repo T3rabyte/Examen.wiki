@@ -232,45 +232,45 @@ Manually setting every email and statement in the editor is too time consuming a
 ### Solution:
 In order to fix this, our developer Miguel Heijmans decided to overhaul the system by making it pull the text data and whether it's true or false for the mails and quiz from JSON files located in the StreamingAssets folder. this now allowed for ease of use better overview and markup.
 
-Sprint Review
-Sprint 1 Review :
+## Sprint Review
+### Sprint 1 Review :
 
 summ
 
 Positive Feedback: 
-*
-*
-*
-*
+* .
+* .
+* .
+* .
 
 negative feedback:
-*
-*
-*
-*
+* .
+* .
+* .
+* .
 
 
 aftw
 
-Sprint 2 Review:
+### Sprint 2 Review:
 
 summ
 
 Positive Feedback:
 
-*
-*
-*
+* .
+* .
+* .
 
 Negative Feedback:
 
-*
-*
-*
+* .
+* .
+* .
 
 aftw
 
-Sprint 3 Review:
+### Sprint 3 Review:
 
 summ
 
