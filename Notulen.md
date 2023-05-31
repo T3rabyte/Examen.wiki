@@ -210,7 +210,7 @@ week 5
 * documentation
 * fixing of merge conflicts
 
-Sprint 4
+### Sprint 4
 week 1
 * Documentation
 * Usertests
