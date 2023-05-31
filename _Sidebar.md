@@ -8,7 +8,7 @@
 * [🌫 Gitflow](https://github.com/T3rabyte/Examen/wiki/Gitflow/)
 * [📝 Notule](https://github.com/T3rabyte/Examen/wiki/Notulen)
 * [🖥 Code Conventions](https://github.com/T3rabyte/Examen/wiki/Code-Conventions)
-* [🗓 Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
+* [🗓 Agile Planning](https://github.com/T3rabyte/Examen/wiki/Agile-Planning)
 * [📜 Pipeline](https://github.com/T3rabyte/Examen/wiki/Pipeline)
 * [🕹 User Test](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
 ## Dev Documentation
