@@ -14,6 +14,7 @@ Product owner:
 
 * Teun Bruin
 * Olaf van Egmond (Lead Artist)
+
 Team
 
 * Artists
