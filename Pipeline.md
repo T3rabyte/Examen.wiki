@@ -1,6 +1,7 @@
 # Pre-Production
 
 ## Conceptualise
+We came up with the game concepts, styles, and workflows through a collaborative group brainstorming session. We gathered as a team, shared ideas, and discussed various possibilities together. This allowed us to leverage the collective creativity and expertise of our team members, resulting in a concept that reflects the shared vision and input from everyone involved. By involving the entire team in the decision-making process, we aim to create a game that embodies our collective ideas and creativity.
 
 # Production
 
