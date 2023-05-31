@@ -62,6 +62,7 @@ Laptop
 Interface
 Through the interface the player can interact with the game.
 
+```mermaid
 graph TD;
     start((Game starts up + cinematic gets shown)) --> mainMenu(user presses multiplayer button);
     mainMenu --> roomList(User gets shown panel with lobbys to join);
@@ -77,3 +78,4 @@ graph TD;
     createRoom --> |User presses create confitm button| privateRoom{Is private toggled on?};
     privateRoom --> |No| createOpenRoom(creates open lobby and joins the user as host);
     privateRoom --> |Yes| createPrivateRoom(creates private lobby and shows code to share withn others, also joins the user as host);
+```
