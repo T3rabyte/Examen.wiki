@@ -91,7 +91,7 @@ This will be where the player can select which game mode they want to do.
 * Tutorial
 * Single Player
 
-Create/join lobby screen
+## Create/join lobby screen
 In this window the player will be able to enter a lobby code to join or create their own. Here they can also enter their display name or use the generate button to get a random name chosen for them. The return button brings them back to the main menu
 
 * Lobby code
@@ -105,6 +105,14 @@ here the player will be able to enter their lobby name and set it to private if 
 * terug
 * private/unprivate
 * room name
+
+## Team select
+In this window the player will be able to select the team they wish to be on. once the player has selected a team they can click on the start game button. The player can also use the Return button to go back to the lobby create/join screen
+* Hacker
+* Spectator
+* Employee
+* return
+* start game
 
 ## In-Game
 #### this will help the player see where they are looking at
