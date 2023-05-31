@@ -2,7 +2,7 @@
 Onze artists werken in Photoshop. Voor achtergronden werken wij in een 3088 x 1440 bestand en voor props 1080 x 1080. We leveren PNGS aan via onze artist channel in Discord. Voor animaties gebruiken we Adobe Animate en Powerpoint.
 
 ### Developers
-De developers leveren alles in GitHub in. Als er nieuwe branch gemaakt moet worden, doe je dat vanuit de ‘develop’ tak. Deze moet een duidelijke benaming krijgen, en in ons geval: Feature#[nummer]_[naam feature].
+De developers leveren alles in GitHub in. Als er nieuwe branch gemaakt moet worden, doe je dat vanuit de ‘develop’ tak. Deze moet een duidelijke benaming krijgen, en in ons geval: Feature#[nummer]-[naam feature].
 
 ### Conceptualiseren
 Voor degene die schetsen aan het maken zijn, gebruiken we dus ook Photoshop, maar artists kunnen hier ook een ander programma voor gebruiken indien dat fijner is. Immers heeft Photoshop de juiste brushes die wij willen gebruiken.
