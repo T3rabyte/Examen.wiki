@@ -7,7 +7,7 @@
  * sprint planning
  * Refinement comments per Userstory
  * Overzicht van prioriteiten Userstory
- 🔴 Notulen: Daily Stand-up / stand-down
+ * Notulen: Daily Stand-up / stand-down
 1.3 Levert een bijdrage aan het ontwerp
 * Visual Sheets per mechanic
 * Wiki pagina: Onderbouwd Functioneel Ontwerp
@@ -22,7 +22,7 @@
 * Volledig afgewerkte Github Repository
 2.2 Test het ontwikkelde product
 * TestFootage van goed te analyseren Usability test
- 🔴 Notulen: Daily Stand-up / stand-down
+* Notulen: Daily Stand-up / stand-down
 # Kerntaak 3
 * 3.1 Optimalizeert het product
 * Voltooide Userstoriues gelabelled als optimalizatie
