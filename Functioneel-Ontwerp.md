@@ -61,3 +61,19 @@ Laptop
 
 Interface
 Through the interface the player can interact with the game.
+
+graph TD;
+    start((Game starts up + cinematic gets shown)) --> mainMenu(user presses multiplayer button);
+    mainMenu --> roomList(User gets shown panel with lobbys to join);
+    roomList --> |User presses back button| mainMenu;
+    roomList --> |User presses dice button| name(Sets random player name);
+    name --> roomList;
+    roomList --> |User presses join by code button| codeJoin{Is the code input filled?};
+    codeJoin --> |No| nothingResponse(Nothing happens);
+    codeJoin --> |Yes| joinLobby(Player joins chosen lobby);
+    roomList --> |User presses join button of a lobby in the lobby list| joinLobby;
+    roomList --> |User presses lobby create button| createRoom(user gets a menu to configurate the lobby);
+    createRoom --> |User presses back button| roomList;
+    createRoom --> |User presses create confitm button| privateRoom{Is private toggled on?};
+    privateRoom --> |No| createOpenRoom(creates open lobby and joins the user as host);
+    privateRoom --> |Yes| createPrivateRoom(creates private lobby and shows code to share withn others, also joins the user as host);
