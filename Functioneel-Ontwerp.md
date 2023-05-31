@@ -65,7 +65,7 @@ Through the interface the player can interact with the game.
 ```mermaid
 graph TD;
     start((Game starts up + cinematic gets shown)) --> mainMenu(user presses multiplayer button);
-    mainMenu --> roomList(User gets shown panel with lobbys to join);
+    mainMenu --> roomList(User gets shown panel with lobbies to join);
     roomList --> |User presses back button| mainMenu;
     roomList --> |User presses dice button| name(Sets random player name);
     name --> roomList;
@@ -79,3 +79,49 @@ graph TD;
     privateRoom --> |No| createOpenRoom(creates open lobby and joins the user as host);
     privateRoom --> |Yes| createPrivateRoom(creates private lobby and shows code to share withn others, also joins the user as host);
 ```
+
+
+# Functional Requirements
+## Start Screen
+This will be the very first screen the player will see, from here they can navigate throughout the screen.
+
+### Gamemodes
+This will be where the player can select which game mode they want to do.
+
+* Tutorial
+* Single Player
+
+Create/join lobby screen
+In this window the player will be able to enter a lobby code to join or create their own. Here they can also enter their display name or use the generate button to get a random name chosen for them. The return button brings them back to the main menu
+
+* Lobby code
+* Name
+* Create
+* return
+
+
+## Lobby details popup
+here the player will be able to enter their lobby name and set it to private if they wish
+* terug
+* private/unprivate
+* room name
+
+## In-Game
+#### this will help the player see where they are looking at
+crosshair
+
+## Functional UI
+This will be the player's most interacted element
+
+* quiz
+    * true and false buttons
+    * Antivirus
+    * popup
+* Timer
+* mails
+    * forward and delete buttons
+    * Popup
+* Social media
+    * settings
+        * private on/off
+    * home
