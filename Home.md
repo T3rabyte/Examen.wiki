@@ -20,3 +20,5 @@
 * [💥 VFX Usage](https://github.com/Bob-Hoogenboom/Warship/wiki/VFX-Usage)
 * [⛵ Movement](https://github.com/Bob-Hoogenboom/Warship/wiki/Movement)
 * [🎥 Camera Movement](https://github.com/Bob-Hoogenboom/Warship/wiki/Camera-Movement)
+
+**KernTaken:** [Gemeente Amsterdam 2023](https://github.com/Bob-Hoogenboom/Warship/wiki/Feitelijke-Opdracht-KonMarine-2023)
