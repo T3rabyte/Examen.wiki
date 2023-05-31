@@ -1,39 +1,30 @@
-### **Initialize the Repository:** 
-Create a new repository on your version control system (e.g., GitHub, GitLab) and clone it to your local machine.
+# Who has what responsibilities?
+We work with several roles within the team:
 
-### **Create a Development Branch:** 
-Create a branch called "develop" from the main branch (e.g., "master" or "main"). This branch will serve as the main development branch for ongoing work.
+Lead Developer: Miguel
+Lead Artist: Micha
+Scrum master: Finley
+Notulist: Olaf
 
-### **Start a Feature:** 
-Whenever you start working on a new feature, create a feature branch from the "develop" branch. Choose a descriptive name for your feature branch that reflects the feature you're working on.
+# Commits
+We push our work to GitHub multiple times a day. We mainly push our work when we are done working on a feature, are testing work and at the end of each day. Commits have professional naming, this way other developers can easily find your commit within your branch.
 
-### **Work on the Feature:** 
-Make changes, add commits, and iterate on your feature branch until it's complete.
+# Pull Request
+We work with the Pull Request system in GitHub. A pull request can never be approved by yourself, this has to be done by another developer who has not been involved in this feature.
+
+# Branches
+Every function gets its own feature branch, this applies to every single card in Trello. All these branches are based of the branch called develop and not the main branch. The main branch will only be used to upload the final product that will be released for the client.
+In this way we create order within the repository and a clean work environment without errors. This also avoids other colleagues working on the same to-do or in the same branch.
+
+These new branches will get a specific new name, this name must be followed at all times.
+
+The name of a new branch will be: Feature#[nummer]-[naam feature].
+The name of a new hotfix will be: Bugfix#[nummer]-[naam bugfix].
+The name of your branch will be based of your Userstory in Trello, to make it clear what team is working on it we used coloured labels.
+![image](https://github.com/T3rabyte/Examen/assets/58071327/c8e9feb5-17dc-43fa-91bf-49e390158736)
 
 
-### **Publish the Feature:** 
-Push your feature branch to the remote repository to make it accessible to other team members.
+ 
 
-### **Create a Pull Request:** 
-On the version control system, create a pull request to merge your feature branch into the "develop" branch. Provide a clear description of the changes and any relevant information.
-
-### **Review and Collaborate:** 
-Other team members review your code, provide feedback, and suggest changes. You can address the feedback by making additional commits on your feature branch.
-
-### **Merge the Feature:** 
-Once the feature is reviewed and approved, merge it into the "develop" branch. This integration step consolidates the completed features into the main development branch.
-
-### **Update the Local Repository:** 
-Switch back to the "develop" branch and pull the latest changes from the remote repository to keep your local repository up to date.
-
-### **Release Preparation:** 
-Create a release branch from the "develop" branch for preparing a new release version. Choose a suitable name for the release branch, such as "release/v1.0.0".
-
-### **Perform Release Tasks:** 
-Perform tasks like version bumping, final bug fixes, updating documentation, and any other tasks required for the release.
-
-### **Merge the Release:** 
-Once the release is ready, merge the release branch into both the "develop" and "master" (or "main") branches. Additionally, tag the merge commit with the release version.
-
-### **Hotfixes:** 
-If any critical issues are discovered in the production code, create a hotfix branch from the "master" (or "main") branch.
+# Release
+At the end of every sprint we will create a release of our product. This will be done in order to keep an eye out on our work per release. Releases are made in Github. In order to make a release you open the home page of your repository, on this home page there will be an option to create a release of the current project. A developer will never make a release on his own accord. This will always be done with the whole team.
