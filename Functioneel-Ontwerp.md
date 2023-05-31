@@ -59,7 +59,7 @@ Phone
 
 Laptop
 
-Interface
+## Interface
 Through the interface the player can interact with the game.
 
 ```mermaid
