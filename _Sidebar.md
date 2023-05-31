@@ -3,7 +3,7 @@
 ## Design
 * [🎮Game Concept](https://github.com/T3rabyte/Examen/wiki/Game-Concept)
 * [🎲 Functional Design](https://github.com/T3rabyte/Examen/wiki/Functioneel-Ontwerp)
-* [🛠 Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
+* [🛠 Technical Design](https://github.com/T3rabyte/Examen/wiki/Technisch-Ontwerp)
 ## Project details
 * [🌫 Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [📝 Notule](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
