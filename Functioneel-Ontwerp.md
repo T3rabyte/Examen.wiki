@@ -18,9 +18,9 @@ Product owner:
 Team
 
 * Artists
-    * Olaf van Egmond (Note Taker)
+    * Olaf van Egmond (Note Taker) (Scrum master)
     * Finley Murronmaa
-    * Riley (Scrum master)
+    * Riley 
     * Micha Janssen 
 * Developers
     * Miguel Heijmans (Lead developer)
