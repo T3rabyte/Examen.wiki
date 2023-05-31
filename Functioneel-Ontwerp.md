@@ -132,6 +132,7 @@ This will be the player's most interacted element
     * true and false buttons
     * Antivirus
     * popup
+    * feedback
 * Timer
 * mails
     * forward and delete buttons
