@@ -1,10 +1,10 @@
 # Who has what responsibilities?
 We work with several roles within the team:
 
-Lead Developer: Miguel
-Lead Artist: Micha
-Scrum master: Finley
-Notulist: Olaf
+* Lead Developer: Miguel
+* Lead Artist: Micha
+* Scrum master: Finley
+* Notulist: Olaf
 
 # Commits
 We push our work to GitHub multiple times a day. We mainly push our work when we are done working on a feature, are testing work and at the end of each day. Commits have professional naming, this way other developers can easily find your commit within your branch.
@@ -18,8 +18,9 @@ In this way we create order within the repository and a clean work environment w
 
 These new branches will get a specific new name, this name must be followed at all times.
 
-The name of a new branch will be: Feature#[nummer]-[naam feature].
-The name of a new hotfix will be: Bugfix#[nummer]-[naam bugfix].
+* The name of a new branch will be: Feature#[nummer]-[naam feature].
+* The name of a new hotfix will be: Bugfix#[nummer]-[naam bugfix].
+
 The name of your branch will be based of your Userstory in Trello, to make it clear what team is working on it we used coloured labels.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/c8e9feb5-17dc-43fa-91bf-49e390158736)
