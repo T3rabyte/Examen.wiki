@@ -1,74 +1,22 @@
-# Wiki - ACCESS DENIED
-
-Welcome to the wiki page for "ACCESS DENIED". This page serves as a centralized knowledge base for the game, providing information about its concept, gameplay, development, and other relevant details.
-
-## Table of Contents
-- [Introduction](https://github.com/T3rabyte/Examen/wiki#introduction)
-- [Gameplay](https://github.com/T3rabyte/Examen/wiki#gameplay)
-- [Development](https://github.com/T3rabyte/Examen/wiki#development)
-- [Technical Specifications](https://github.com/T3rabyte/Examen/wiki#technical-specifications)
-- [Installation and Setup](https://github.com/T3rabyte/Examen/wiki#installation-and-setup)
-- [Troubleshooting](https://github.com/T3rabyte/Examen/wiki#troubleshooting)
-- [Contributing](https://github.com/T3rabyte/Examen/wiki#contributing)
-- [License](https://github.com/T3rabyte/Examen/wiki#license)
-
-## Introduction
-
-ACCESS DENIED is a cybersecurity awareness game developed on behalf of the Municipality of Amsterdam. The game aims to educate players about cybersecurity best practices through interactive challenges and simulated real-life scenarios. By playing the game, users can enhance their knowledge of cybersecurity threats, develop critical thinking skills, and learn how to make secure decisions in various situations.
-
-## Gameplay
-
-The gameplay in "ACCESS DENIED" revolves around a series of tasks that players must complete to progress and earn points. The core elements of the gameplay include:
-
-- **True or False Questions:** Players are presented with true or false questions related to cybersecurity. They must select the correct answer within a given time limit.
-
-- **Email Management:** Players are tasked with managing a virtual inbox containing both malicious and non-malicious emails. They must assess the emails' maliciousness and perform appropriate actions like forwarding or deleting them.
-
-- **Consequences:** Incorrect answers or mishandling of emails lead to consequences, such as screen freezing or pop-ups, to simulate real-life repercussions of cybersecurity mistakes.
-
-- **Scoring and Timer:** Players earn points for correct answers and successful email management. A timer adds an element of urgency and challenges players to complete tasks within a specified time frame.
-
-- **Multiplayer Mode:** In the future, the game may include a multiplayer mode where one player acts as the hacker, introducing additional challenges for other players who act as defenders.
-
-## Development
-
-The development of ACCESS DENIED involves the use of the Unity game engine and C# scripting language. The following development aspects are crucial to the project:
-
-- **Architecture:** The game follows a component-based architecture, utilizing Unity's game object and component system.
-- **Code Organization:** C# scripts are employed to implement game logic, input handling, and communication between components.
-- **Scriptable Objects:** Scriptable Objects are used to store and manage game data, such as question banks, email contents, and consequences.
-- **Scene Management:** Unity's scene management features enable the organization of different game screens, such as the main menu, gameplay, and game over screens.
-- **Multiplayer Development:** The potential future implementation of multiplayer mode will involve utilizing the Photon Unity Networking (PUN) framework for network synchronization and player interactions.
-
-For detailed technical information, refer to the [Technical Design](https://github.com/T3rabyte/Examen/wiki/Technisch-Ontwerp) document.
-
-## Technical Specifications
-
-- **Unity Game Engine:** [Version 2022.2.6f1]
-- **Programming Language:** C#, JSON
-- **Development Environment:** Visual Studio code
-- **Version Control:** Git ([GitHub](https://github.com/T3rabyte/Examen), GitLab, or Bitbucket)
-
-## Installation and Setup
-To install and set up ACCESS DENIED , follow these steps:
-
-- download the exe from [GitHub](https://github.com/T3rabyte/Examen/releases/tag/stable) or download the game package from the [official website](https://github.com/T3rabyte/Examen/releases/tag/stable).
-- Follow the on-screen instructions to navigate the game and start playing. 
-
-- for development Clone the game repository and Open the game project in Unity [version 2022.2.6f1].
-- Ensure that the required dependencies and plugins are properly installed.
-- Configure the development environment to support Unity game development.
-- Open the project in the development environment and build/run the game.
-- Follow the on-screen instructions to navigate the game and start playing.
-
-## Troubleshooting
-If you encounter any issues or need assistance with the ACCESS DENIED game, please refer to the following resources:
-
-- The [Troubleshooting](https://github.com/T3rabyte/Examen/issues) page in the wiki provides a list of common issues and their solutions.
-- For additional support, you can reach out to the development team by [contacting us](https://github.com/T3rabyte/Examen/issues).
-
-## Contributing
-We welcome contributions to improve and enhance ACCESS DENIED. If you are interested in contributing, please follow the guidelines outlined in the [Contributing Guide](https://github.com/T3rabyte/Examen/blob/main/CONTRIBUTING.md) in the game repository.
-
-## License
-ACCESS DENIED is released under the [MIT License](https://github.com/T3rabyte/Examen/blob/main/LICENSE). Please review the license terms and conditions for usage and distribution of the game.
+# Welcome to the Warship wiki!
+## Design Documentation
+* [🎮Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
+* [🎲 Functional Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
+* [🛠 Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
+## Project Documentation
+* [🌫 Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
+* [📝 Notule](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
+* [🖥 Code Conventions](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
+* [🗓 Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
+* [📜 Pipeline](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
+* [🕹 User Test](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
+## Development Documentation
+* [🕸 Hexagon Grid System](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
+* [💻 User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
+* [🔊 Audio](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
+* [ℹ️ Ally Information](https://github.com/Bob-Hoogenboom/Warship/wiki/Ally-Information)
+* [🔄 Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
+* [🗡️ Attack system](https://github.com/Bob-Hoogenboom/Warship/wiki/Attack-system)
+* [💥 VFX Usage](https://github.com/Bob-Hoogenboom/Warship/wiki/VFX-Usage)
+* [⛵ Movement](https://github.com/Bob-Hoogenboom/Warship/wiki/Movement)
+* [🎥 Camera Movement](https://github.com/Bob-Hoogenboom/Warship/wiki/Camera-Movement)
