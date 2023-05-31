@@ -8,9 +8,9 @@ When adding a usertest to this page, include the following elements:
 - Positive Feedback.
 - Negative Feedback.
 
-## User-Tests
+## User Tests
 
-- User-Test by Miguel
+### User Test by Miguel
 - Name tester: Dylan
 - Date: 30-04-2023, 21:15
 - Version: 1.0.0
