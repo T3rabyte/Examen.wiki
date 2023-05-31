@@ -1,4 +1,4 @@
-Kerntaak 1
+# Kerntaak 1
 1.1 stelt de opdracht vast
  Product Backlog
 1.2 levert een bijdrage aan het projectplan
@@ -16,14 +16,14 @@ Kerntaak 1
  Wiki pagina: Onderbouwde Code Conventions
  Wiki pagina: Onderbouwde Pipeline
  Wiki pagina: Onderbouwde Gitflow
-Kerntaak 2
+# Kerntaak 2
 2.1 Realiseert (onderdelen van) een product
  Product build & demo video
  Volledig afgewerkte Github Repository
 2.2 Test het ontwikkelde product
  TestFootage van goed te analyseren Usability test
  🔴 Notulen: Daily Stand-up / stand-down
-Kerntaak 3
+# Kerntaak 3
 3.1 Optimalizeert het product
  Voltooide Userstoriues gelabelled als optimalizatie
 3.2 Levert een product op
