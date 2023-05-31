@@ -3,7 +3,7 @@
 *  Access denied is an educational puzzle game The primary purpose of the game is to educate players about cybersecurity risks pertaining to data breaches and personal data. This is done through having the player sit in a room and interact with multiple monitors to complete quizzes disguised as office tasks (work environment and emails) where they test their knowledge or get feedback when they answer incorrectly.
 ## Description
 * Embark on an educational journey as an office worker for the municipality of Amsterdam in this immersive video game. 
-* Your mission is to complete tasks before being allowed to go home. 
+* Your mission is to complete tasks within a 10-15 minute time period before being allowed to go home. 
 * Engage in two quizzes cleverly disguised as emails and a work environment. 
 * Explore the room and interact with monitors to answer related questions, discover helpful tips through played voice lines on the phone, and safeguard your personal data by using the laptop to set your social media account on private. 
 * The game's main goal is to educate players about cybersecurity risks, data breaches, and the protection of personal information. 
