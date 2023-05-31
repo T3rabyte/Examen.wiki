@@ -5,8 +5,8 @@
  * sprint backlog
  * Userstories en Todo's aan elkaar gekoppeld
  * sprint planning
- ** Refinement comments per Userstory
- ** Overzicht van prioriteiten Userstory
+     * Refinement comments per Userstory
+     * Overzicht van prioriteiten Userstory
  * Notulen: Daily Stand-up / stand-down
 1.3 Levert een bijdrage aan het ontwerp
 * Visual Sheets per mechanic
