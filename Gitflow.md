@@ -21,6 +21,7 @@ These new branches will get a specific new name, this name must be followed at a
 The name of a new branch will be: Feature#[nummer]-[naam feature].
 The name of a new hotfix will be: Bugfix#[nummer]-[naam bugfix].
 The name of your branch will be based of your Userstory in Trello, to make it clear what team is working on it we used coloured labels.
+
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/c8e9feb5-17dc-43fa-91bf-49e390158736)
 
 
