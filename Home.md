@@ -1,4 +1,4 @@
-# Welcome to the Warship wiki!
+# Welcome to the ACCESS DENIED wiki!
 ## Design Documentation
 * [🎮Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
 * [🎲 Functional Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
