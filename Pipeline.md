@@ -29,5 +29,10 @@ Specifically, we are using Unity version 2022.2.6f1 for our development process.
 
 By leveraging our collective expertise in Unity and utilizing this specific version, we aim to maximize productivity and deliver a high-quality project.
 
-## Taak verdeling
-We decided to work agile, which means there is not one character artist and one prop artist. Everyone picks up the tasks that have high priority in Trello, of course, we keep in mind what we are good at.
+## Division of tasks
+
+We have adopted an agile workflow for our project, which promotes flexibility and collaboration among team members. In this approach, we do not assign specific roles such as a dedicated character artist or prop artist. Instead, everyone on the team is encouraged to pick up tasks based on their priority as defined in Trello.
+
+While selecting tasks, we take into consideration each team member's skills and expertise. This ensures that tasks are assigned to individuals who are well-suited and proficient in the respective areas. By leveraging our strengths and distributing the workload based on priority, we aim to maximize productivity and efficiency.
+
+The agile methodology allows us to adapt to changing requirements, iterate quickly, and foster a collaborative environment. By working in this manner, we can effectively meet project objectives while utilizing the skills of each team member to their fullest potential.
