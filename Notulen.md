@@ -104,3 +104,128 @@ Conclusie:
 Conclusie:
 
 
+
+# Sprint Presentations
+Sprint Review 1:
+https://docs.google.com/presentation/d/1J_ShBvDx5Wcr6idlFak9AhxxkgLu3JBb/edit?usp=sharing&ouid=106659659565576633921&rtpof=true&sd=true
+
+Sprint Review 2:
+https://docs.google.com/presentation/d/1ANRANvZG5ISPILtGPumLNyDdul8J97aY/edit?usp=sharing&ouid=106659659565576633921&rtpof=true&sd=true
+
+Sprint Review 3:
+https://docs.google.com/presentation/d/1w9DfyjvdTiJKegSCwaDUmvDJ5-O7nSJM/edit?usp=sharing&ouid=106659659565576633921&rtpof=true&sd=true
+
+## Sprint planning
+### Sprint 1
+Week 1
+
+* choose client
+* making the trello
+* individual artist work
+* moodboard
+* style board & sketches
+* fishnet setup
+* start of unity project
+* thumbnails
+* blockout
+
+Week 2
+
+* pipeline
+* trello
+* game concept
+* 3d sketches
+* 3d props
+* storyboard
+* player controller
+* interactive environment
+* main gameplay loop
+
+### Sprint 2
+Week 1
+
+* models & UV
+* powerpoint
+* finishing 3d models for demo
+* storyboard & UI
+* documentation
+* 2d assets
+* lobby system
+* win and lose condition
+
+Week 2
+* new props
+* UI
+* more models
+* virus popup
+* tips phone
+
+Week 3
+* texturing
+* cutscene
+* UI
+* Models
+* UV
+* lobby
+* Anti-Virus
+* email system
+* social media
+
+Sprint 3
+Week 1
+* lobby system
+* texturing
+* ui
+* merging
+* presentation
+* email and quiz system to use JSON
+
+Week 2
+
+* vacation
+
+Week 3
+
+* models
+* UI
+* cinematic
+* hacker room
+* finishing multiplayer
+* social media
+
+Week 4
+* bugfixing
+* textures
+* finishing employee room
+* UI
+* implementation of final features
+* polish
+
+week 5
+* intro cinematic
+* rendering
+* presentation
+* sounds & editing
+* UI
+* documentation
+* fixing of merge conflicts
+
+Sprint 4
+week 1
+* Documentation
+* Usertests
+
+# Sprint refinements
+
+
+## Sprint 2 Refinement
+clicking false button when this was the correct answer would result in it being counted as incorrect and punishing the player and vice versa
+
+### Solution:
+added a ! in front of the if statement which now made the if statement do the opposite of what it did before.
+
+## Sprint 3 Refinement
+Manually setting every email and statement in the editor is too time consuming and doesn't allow for markup.
+
+### Solution:
+In order to fix this, our developer Miguel Heijmans decided to overhaul the system by making it pull the text data and whether it's true or false for the mails and quiz from JSON files located in the StreamingAssets folder. this now allowed for ease of use better overview and markup.
