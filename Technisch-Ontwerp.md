@@ -1,14 +1,9 @@
-# NOT FINISHED!!!!!!!!!!!!!!!
-
-
-
-
 # 🗂General
 For our  design we wanted to make an educative game that could be played in multiplayer and decided to make it in the style of a quiz. around this we built the idea of having a room with interactive monitors on which the quiz would be played along with some other extra features like the antivirus the, popup and the social media page. we also decided very quickly to use FishNet for the multiplayer.
 
 # 📂Quiz & mail system
 
-##📄1st version
+## 📄1st version
 At first we decided to make the quiz system system by making an array and having the user be able to set each question in the editor and set for each question whether they are true or false, the contents of which then get displayed in a random order.
 through use we found out that having to set each question manually was a pain and that it felt a bit too basic as it didn't allow for any markup of the text.
 
