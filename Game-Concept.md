@@ -17,8 +17,14 @@
 
 * Serious/Advergame: The game has a serious purpose of educating players about cybersecurity risks and personal data protection. It serves as an advergame, aiming to promote awareness and understanding of these topics.
 ## Key Features
-Game style: Semi-realistic
-Vehicles: We will be using ship models based on the real deal! So you may recognize some ships while playing this game.
-3D world: This game will be played in a 3D world, allowing you to look ahead and plan out your next move.
-Platform
-PC is the platform we chose due to time constraints, making development easier, and the fact that setting it up on a PC is easier at conventions than on a console.
+* Educational Gameplay: The game's primary focus is to educate players about cybersecurity risks, data breaches, and personal data protection. It provides interactive quizzes and tasks that teach players about these topics in an engaging way.
+
+* Quizzes Disguised as Emails and Work Environment: Players encounter quizzes cleverly presented as emails and a simulated work environment. They need to explore and interact with different elements to answer questions and progress through the game.
+
+* Interactive Environment: Players can look around a room and interact with various objects, such as monitors, phones, and laptops. Clicking on these objects allows them to start answering questions, receive tips through voice lines, and adjust their social media account settings.
+
+* Knowledge Testing: The game challenges players to answer questions related to cybersecurity and data privacy through a work environment and emails. By successfully completing these tasks, players can advance and ultimately win the game.
+
+* Focus on Data Breaches and Personal Data: The game aims to raise awareness about cybersecurity risks and the importance of protecting personal information. It provides insights into the consequences of data breaches and offers practical tips to enhance data privacy.
+
+* Serious Purpose and Advergame Elements: The game serves as an advergame, combining entertainment with a serious purpose of educating players about cybersecurity. It aims to promote awareness and understanding of online security threats and best practices.
