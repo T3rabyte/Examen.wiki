@@ -278,18 +278,18 @@ aftw
 summ
 
 Positive Feedback:
-*
-*
-*
-*
+* .
+* .
+* .
+* .
 
 
 
 Negative Feedback:
-*
-*
-*
-*
+* .
+* .
+* .
+* .
 
 
 
