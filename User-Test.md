@@ -8,10 +8,10 @@ When adding a usertest to this page, include the following elements:
 - Positive Feedback.
 - Negative Feedback.
 
-## User Tests
+# User Tests
 alle usertests met footage zijn hier te vinden: https://www.youtube.com/playlist?list=PLzbnwUn60IRhF4fOdEs48WG9JWDFiIwr-
 
-### User Test by Miguel
+## User Test by Miguel
 - Name tester: Dylan
 - Date: 30-04-2023, 21:18
 - Version: 1.0.0
@@ -47,7 +47,7 @@ conclusion:
 - add a tutorial mode or use the tips system to become a sort of tutorial where the objective and things to do are told over the phone (think of five nights at freddy's). \
 - maybe change the "afwijzen" text to a button that closes the popup too.
 
-### User Test by Miguel
+## User Test by Miguel
 - Name tester: EJ
 - Date: 31-05-2023, 19:30
 - Version: 1.0.0
@@ -72,7 +72,7 @@ Negative Feedback:
 conclusion: 
 
 
-### User Test by Miguel
+## User Test by Miguel
 - Name tester: Eva
 - Date: 31-05-2023, 19:50
 - Version: 1.0.0
