@@ -1,20 +1,33 @@
-### Artists
-Onze artist werken in: photoshop, maya, 3dsMax, blender, substance painter, adobe premiere pro. voor de kleine models gebruiken we 2500 polygonen. voor de complexe/grote gebruiken we 5000 polygonen. de textures worden gemaakt in 4069 X 4069 pixels. we gebruiken normal maps, base color, height maps, roughness metallic voor texture maps. die worden aangeleverd als .fbx bestand.
+# Pre-Production
 
-### Developers
-De developers leveren alles in GitHub in. Als er nieuwe branch gemaakt moet worden, doe je dat vanuit de ‘develop’ tak. Deze moet een duidelijke benaming krijgen, en in ons geval: Feature#[nummer]-[naam feature].
+## Conceptualise
 
-### Conceptualiseren
-Voor degene die schetsen aan het maken zijn, gebruiken we dus ook Photoshop, maar artists kunnen hier ook een ander programma voor gebruiken indien dat fijner is. Immers heeft Photoshop de juiste brushes die wij willen gebruiken.
+# Production
 
-### VFX
-De artist maken de VFX in unity en sturen die als een unity package door naar de specifieke devloper die het implementeerd.
+## Modeling, Texturing, and Animating.
+Our team of artists utilizes various software tools for their work, including:
 
-### UI
-De artist maken de UI in adobe illustator en photoshop sturen die via Wetransfer door naar de specifieke devloper die het implementeerd.
+* Photoshop: For image editing and texture creation.
+* Maya: For 3D modeling, animation, and rendering.
+* 3ds Max: For 3D modeling, animation, and rendering.
+* Blender: For 3D modeling, animation, and rendering.
+* Substance Painter: For texture painting and material authoring.
+* Adobe Premiere Pro: For video editing and post-production.
 
-### SFX
-Geluid word van YouTube of een internet website gehaald en getransporteerd als MP3 file. Momenteel proberen we realistische geluiden te gebruiken die rechtstreeks van de natuur komt. Software volgorde We beginnen met concepten in Photoshop om de vervolgens te renderen in hetzelfde programma. Sommige sprites worden in Adobe Animate gestopt om te animeren voordat alles naar de devs geleverd word via Discord.
+When creating models, we adhere to specific polygon counts based on complexity. For small models, we aim for approximately 2500 polygons, while complex or larger models can go up to 5000 polygons.
 
-### Taakverdeling
-Toen we begonnen met dit project, hadden we verschillende belangrijke rollen verdeeld: Finley de scrum master, Reily de product owner, Teun de lead developer en Micha de lead artist. Dus Micha controleerde de dingen die de artists gemaakt hebben en die werden vervolgens door devs geïmplementeerd. Finley hield alle planning bij als scrum master en Olaf maakte notulen en hield contact met klant.
+To ensure high-quality textures, we create them with a resolution of 4069 x 4069 pixels. These textures typically consist of normal maps, base color, height maps, roughness, and metallic maps.
+
+Finally, the deliverables from our artists are provided as .fbx files, which contain the 3D models along with their associated textures and materials.
+
+By utilizing these tools and specifications, our artists strive to create visually appealing and optimized assets for our project.
+
+## Engine
+We have chosen to develop the project in Unity due to our team's extensive experience with this game engine.
+
+Specifically, we are using Unity version 2022.2.6f1 for our development process. This version provides us with the necessary tools, features, and stability to create our project efficiently and effectively.
+
+By leveraging our collective expertise in Unity and utilizing this specific version, we aim to maximize productivity and deliver a high-quality project.
+
+## Taak verdeling
+We decided to work agile, which means there is not one character artist and one prop artist. Everyone picks up the tasks that have high priority in Trello, of course, we keep in mind what we are good at.
