@@ -14,8 +14,8 @@
 ## Dev Documentation
 * [📧❓ quiz & Mail System](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
 * [🐦 Social media](https://github.com/T3rabyte/Examen/wiki/Social-media)
-* [💡 tips](https://github.com/T3rabyte/Examen/wiki/User-Test)
-* [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/User-Test)
-* [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/User-Test)
-* [👥 MP](https://github.com/T3rabyte/Examen/wiki/User-Test)
-* [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [💡 tips](https://github.com/T3rabyte/Examen/wiki/tips)
+* [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/AV-&-Popup)
+* [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/Lobby)
+* [👥 MP](https://github.com/T3rabyte/Examen/wiki/MP)
+* [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/Input)
