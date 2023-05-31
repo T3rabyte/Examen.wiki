@@ -1,11 +1,13 @@
 # Game Concept
 ## Introduction
-* Warship is a turn-based strategy game where the player gets multiple missions to complete. This game will be played on a hexagonal grid map where the *  player controls a team of ships.
+*  Access denied is an educational puzzle game The primary purpose of the game is to educate players about cybersecurity risks pertaining to data breaches and personal data. This is done through having the player sit in a room and interact with multiple monitors to complete quizzes disguised as office tasks (work environment and emails) where they test their knowledge or get feedback when they answer incorrectly.
 ## Description
-* Warship is viewed through an overhead camera rather than being present in the battle yourself. You cannot control the fleet to move and/or attack in whatever way you tell them to. This kind of movement will be used in many missions.
-* There will be multiple missions included in this game. For instance, there is an elimination mission which is purely focused on battle, and an escort mission where the player has to rescue civilians.
-* In each mission, the player will be assigned a team of ships to battle the enemy. It's the player's job to think of a strategy to complete the objective.
-* The player will have five minutes of gameplay to introduce them to and give them an idea of the navy.
+* Embark on an educational journey as an office worker for the municipality of Amsterdam in this immersive video game. 
+* Your mission is to complete tasks before being allowed to go home. 
+* Engage in two quizzes cleverly disguised as emails and a work environment. 
+* Explore the room and interact with monitors to answer related questions, discover helpful tips through played voice lines on the phone, and safeguard your personal data by using the laptop to set your social media account on private. 
+* The game's main goal is to educate players about cybersecurity risks, data breaches, and the protection of personal information. 
+* Prepare yourself to learn about online security, and emerge as a cybersecurity-savvy individual!
 ## Genre
 * Educational: The game's primary goal is to educate players about cybersecurity risks, data breaches, and personal data. It aims to provide information and raise awareness about these topics.
 
