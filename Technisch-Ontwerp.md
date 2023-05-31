@@ -18,7 +18,7 @@ because of our findings in the initial version we decided to change it to use JS
 More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
 
 # 📂Lobby & MP system
-This aspect of the game uses Fishnet, we chose fishnet because it suited our needs the best. This feature took the longest to complete because of it's sheer complexity which we severely underestimated at the time we started our project, we only realised how much time it took near the end of the second sprint which was also where we decided to stop focusing on it but not drop it which was one of our big mistakes which resulted in lack of manpower that impacted the quality of the final version. Currently it is used for the main menu and selecting each team and making the rooms, although it is completed because of the time it took we had no time to implement any gameplay for the other team.
+This aspect of the game uses Fishnet, we chose fishnet because it suited our needs the best. This feature took the longest to complete because of it's sheer complexity which we severely underestimated at the time we started our project, we only realised how much time it took during the second sprint which was also where we decided to change to unity relay but not stop focusing on it which was something we should have done to free up time for other aspects of the game.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/3c5211d8-22c4-4140-84b6-d462c7bb38f6)
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/f75fb5ef-ad0c-4064-b659-e63fff647b91)
