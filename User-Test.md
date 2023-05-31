@@ -10,10 +10,10 @@ When adding a usertest to this page, include the following elements:
 
 ## User-Tests
 
-User-Test by Miguel
-Name tester: Dylan
-Date: 30-04-2023, 21:15
-Version: 1.0.0
+- User-Test by Miguel
+- Name tester: Dylan
+- Date: 30-04-2023, 21:15
+- Version: 1.0.0
 
 The first impression of the game that it is very futuristic and modern, there is not much found that makes it a game for marine, but this is only the main screen; further improvements will be made. Every menu looks good and works as it should and is loud and clear to the user.
 
