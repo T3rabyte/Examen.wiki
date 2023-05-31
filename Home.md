@@ -1,7 +1,7 @@
 # Welcome to the ACCESS DENIED wiki!
 ## Design Documentation
 * [🎮Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
-* [🎲 Functional Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
+* [🎲 Functional Design](https://github.com/T3rabyte/Examen/wiki/Functioneel-Ontwerp)
 * [🛠 Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
 ## Project Documentation
 * [🌫 Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
