@@ -12,7 +12,7 @@ When adding a usertest to this page, include the following elements:
 
 ### User Test by Miguel
 - Name tester: Dylan
-- Date: 30-04-2023, 21:15
+- Date: 30-04-2023, 21:18
 - Version: 1.0.0
 
 >tester was given no prior experience or context on the game
