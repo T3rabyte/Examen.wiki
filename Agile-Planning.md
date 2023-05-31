@@ -1,5 +1,7 @@
 # Agile Planning - ACCESS DENIED
 
+Trello: https://trello.com/b/HAegNzcN/examengroepje03
+
 ## Project Overview
 
 The goal of this project is to develop a game that raises awareness about cybersecurity within the Municipality of Amsterdam. The game will simulate real-life cybersecurity scenarios and provide players with interactive challenges to test their knowledge and skills. The gameplay will involve answering true or false questions, forwarding or deleting emails based on their maliciousness, and facing consequences for incorrect answers. Players will earn points for correct answers and the game will include a time limit. Additionally, there is a possibility to add a multiplayer mode where one player acts as the hacker.
