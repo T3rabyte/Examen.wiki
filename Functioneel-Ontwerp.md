@@ -25,3 +25,39 @@ Team
 * Developers
     * Miguel Heijmans (Lead developer)
     * Teun Bruin
+
+# Description of functions
+## Core Gameplay
+
+The core gameplay of Warship will be made of Tasks. There will be Two quizzes that the player can choose from (doing both makes it easier to win but only one is required to win) to complete.
+
+The core gameplay focuses on combining educational elements with interactive gameplay mechanics, where players must navigate through tasks and quizzes to foster cybersecurity awareness and protect personal data.
+
+* Task Completion: Players must complete various tasks before being allowed to go home. These tasks involve quizzes disguised as emails and a work environment, which players must interact with and solve to progress through the game.
+
+* Quiz Gameplay: Players engage in quizzes presented as emails and a simulated work environment. They need to explore the room, click on different monitors, and interact with objects to answer questions related to cybersecurity risks and data breaches.
+
+* Exploration and Interaction: The game allows players to explore a room, interact with different elements, such as monitors, phones, and laptops, to gather information, receive tips, and adjust privacy settings. Clicking on objects triggers actions and reveals important details.
+
+* Problem-Solving: The gameplay involves answering questions related to cybersecurity and data privacy. Players must apply their knowledge (gained through playing the game) and critical thinking to progress through the game and successfully complete tasks.
+
+* Education and Awareness: The game aims to educate players about cybersecurity risks, data breaches, and personal data protection. It provides informative content, tips, and insights to raise awareness and enhance players' understanding of these topics.
+
+The player will Look around a room to interact with relevant Objects. The objects are monitors, a phone, and  a laptop. The player can use these objects to complete their tasks to win.
+
+## Game Mechanics
+## Game Flow
+
+Players will select a Game Mode to do their tasks in. The Modes consist of the following:
+
+* Single Player
+
+## Objects
+Monitor
+
+Phone
+
+Laptop
+
+Interface
+Through the interface the player can interact with the game.
