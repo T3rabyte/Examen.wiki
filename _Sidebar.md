@@ -12,3 +12,11 @@
 * [📜 Pipeline](https://github.com/T3rabyte/Examen/wiki/Pipeline)
 * [🕹 User Test](https://github.com/T3rabyte/Examen/wiki/User-Test)
 ## Dev Documentation
+* [📧 Mail System](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [🐦 Social media](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [❓ quiz](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [💡 tips](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [👥 MP](https://github.com/T3rabyte/Examen/wiki/User-Test)
+* [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/User-Test)
