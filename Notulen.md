@@ -215,16 +215,16 @@ week 1
 * Documentation
 * Usertests
 
-# Sprint refinements
+# Sprint polish
 
 
-## Sprint 2 Refinement
+## Sprint 2 Polish
 clicking false button when this was the correct answer would result in it being counted as incorrect and punishing the player and vice versa
 
 ### Solution:
 added a ! in front of the if statement which now made the if statement do the opposite of what it did before.
 
-## Sprint 3 Refinement
+## Sprint 3 Polish
 Manually setting every email and statement in the editor is too time consuming and doesn't allow for markup.
 
 ### Solution:
