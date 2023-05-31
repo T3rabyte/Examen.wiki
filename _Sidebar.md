@@ -5,11 +5,11 @@
 * [🎲 Functional Design](https://github.com/T3rabyte/Examen/wiki/Functioneel-Ontwerp)
 * [🛠 Technical Design](https://github.com/T3rabyte/Examen/wiki/Technisch-Ontwerp)
 ## Project details
-* [🌫 Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
-* [📝 Notule](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
+* [🌫 Gitflow](https://github.com/T3rabyte/Examen/wiki/Gitflow/)
+* [📝 Notule](https://github.com/T3rabyte/Examen/wiki/Notulen)
 * [🖥 Code Conventions](https://github.com/T3rabyte/Examen/wiki/Code-Conventions)
 * [🗓 Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
-* [📜 Pipeline](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
+* [📜 Pipeline](https://github.com/T3rabyte/Examen/wiki/Pipeline)
 * [🕹 User Test](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
 ## Dev Documentation
 * [🕸 Hexagon Grid System](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
