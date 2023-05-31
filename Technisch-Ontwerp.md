@@ -1,28 +1,33 @@
-# Technical Design - ACCESS DENIED
-## Architecture
-Voor het originele concept van de game zouden 2 vr-headsets de game runnen en met elkaar praten over een netwerk voor het multiplayer aspect. Daarvoor hebben we onderzoek gedaan naar verschillende netwerk oplossingen. Er is gekeken naar oplossingen zoals Mirror, Photon Fusion, Netcode for GameObjects + Relay en Photon Pun 2. Er is uiteindelijk gekozen voor Fish-Net. Er is voor Fish-Net gekozen omdat het een betrouwbare, Makkelijk te gebruiken en flexibele peer-to-peer instantie op kan zetten en daarnaast ook gratis is. Precies het gene wat past binnen ons originele ontwerp. Na feedback van de klant stapte we echter weg van vr-headsets en veranderde ons plan naar een game waarbij meerdere spelers tegelijk elkaar konden vinden en potjes van onze game te spelen. Dit was echter niet meer haalbaaar met Fish-Net. Daarom is later overgestapt naar Unity's Lobby voor het lobby gedeelte en Netcode for GameObjects + Unity's Relay. Deze keuze is gemaakt omdat Lobby een vertrouwde service bied die ons makkelijk in staat stelt een lobby systeem op te zetten. Ook kan deze service voor enige tijd gebruit worden per maand zonder er voor te hoeven betalen. De keuze voor Netcode en Relay werdt vooral gemaakt door de eenvoudige intergratie die het heeft met Lobby. Ook deze service kan voor enige tijd gebruikt worden zonder er voor te hoeven betalen. 
+# NOT FINISHED!!!!!!!!!!!!!!!
 
-De game volgt een op componenten gebaseerde architectuur binnen de Unity-game-engine. De belangrijkste componenten en technologieën die bij de ontwikkeling van het spel zijn gebruikt, zijn onder meer:
 
-### Spelobjecten en -componenten
 
-- **Speler:** Vertegenwoordigt het personage van de speler in het spel.
-- **Vragenbeheerder:** Behandelt het genereren en presenteren van waar of onwaar vragen.
-- **E-mailbeheer:** beheert de virtuele inbox, e-mailinhoud en acties (e-mails doorsturen of verwijderen).
-- **Score Manager:** Houdt de score van de speler bij en werkt deze bij op basis van correcte antwoorden en succesvol e-mailbeheer.
-- **Timer:** beheert de afteltimer voor het spel.
-- **UI Manager:** Beheert de elementen van de gebruikersinterface en geeft feedback over de acties van spelers en de voortgang van het spel.
 
-### Scripting en codeorganisatie
+🗂General
+For our Design we want to make a Turn-Based Strategy game with Hexagon Tiles. We quickly found a cool tool that generates Hexagon Tiles like Unity's terrain tool with just a simple Material. However letting the player move across these generated Tiles proved to be a challenge as the Tiles hold little information once they are created.
 
-- **C#-scripts:** gebruikt voor spellogica, invoerverwerking en communicatie tussen componenten.
-- **Scriptbare objecten:** gebruikt om spelgegevens op te slaan en te beheren, zoals vragenbanken, e-mailinhoud en gevolgen.
-- **Scènebeheer:** Wordt gebruikt om verschillende gameschermen te beheren, zoals het hoofdmenu, gameplay en game-over-schermen.
-- **Unity-evenementen:** gebruikt voor communicatie tussen componenten en het activeren van specifieke acties op basis van spelerinvoer of spelgebeurtenissen.
+📂Tile System
+📄1st attempt
+we remade the Tile System 2 Times. As I looked at the Hexagon Tiles that were created with the tool I figured out that its just as a square tile system but with an offset every other row. And from a previous project I knew how to make a normal square grid so I started making a square grid with tiles the size of the Hexagons Diameter.
 
-## Ontwikkelomgeving en tools
 
-- **Unity Game Engine:** Versie [2022.2.6f1]
-- **C# IDE:** Visual Studio-code
-- **JSON IDE:** Visual Studio-code
-- **Versiebeheer:** Git (GitHub)
+
+I eyeballed the diameter value a bit the first time. after making the grid I had a hard time figuring out how the player could move the ships around and after a few trials and errors I kind off gave up on this attempt as I saw a lot of ways I could have done this different and I was very stuck with the code I had settled on this attempt.
+
+
+
+📄2nd attempt
+I found a Tutorial about how to make a hexagon tile movement system. I looked trough the tutorial and tied it to the already excisiting Hexagon Tile terrain tool. The hexagons do keep track of their positions once they are created and I can get their Material properties too. So I made a system that checks which Tiles have the 'Water' material and then it instantiates a Tile prefab on the exact center of every Tile with the 'water' material. The prefab is needed to store and get information about the tile on the go.
+
+
+
+More detail about this attempt can be found in [Hexagon-Grid-System](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
+
+📂Resolution
+This game is currently run with a resolution of 1920 x 1080 pixels. Due to some systems running on the amount of pixels on the screen, it may bug when you use a lower resolution.
+
+While developing this game, we found a lot of bugs when changing the resolution in-game. When dragging with the camera, or sometimes pressing a button; it will lead to some misplacements of the buttons, or the camera being transported to the wrong position.
+
+
+
+While there are multiple options for resolutions in-game right now, it is recommended that you will use the standard 1920x1080 to get the best gaming experience. But we have to manually fix every button to an ankhor point and change the way the camera calculates with pixel resolution in the future and test it a lot.
