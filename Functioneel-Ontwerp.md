@@ -13,15 +13,15 @@ Client:
 Product owner:
 
 * Teun Bruin
-* Olaf van Egmond (Lead Artist)
+* Reily nooij
 
 Team
 
 * Artists
-    * Olaf van Egmond (Note Taker) (Scrum master)
-    * Finley Murronmaa
-    * Riley 
-    * Micha Janssen 
+    * Olaf van Egmond (Note Taker)
+    * Finley Murronmaa (Scrum master)
+    * Reiley nooij 
+    * Micha Janssen (Lead artist)
 * Developers
     * Miguel Heijmans (Lead developer)
     * Teun Bruin
