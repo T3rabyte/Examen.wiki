@@ -18,13 +18,15 @@ alle usertests met footage zijn hier te vinden: https://www.youtube.com/playlist
 
 >tester was given no prior experience or context on the game
 
-on the main menu the first thing the player thinks of doing is to press "play alone" since they are playing alone but this does not work as only play together works to which they needed assistance to press the correct button. when creating the lobby the player was given some minor assistance but this was done for the sake of speeding things up as the player did seem to understand what had to be done before being told what to do. it wasn't immediately clear to the player which team they should join.
+On the main menu, the first thing the player thinks of doing is pressing 'Play Alone' since they are playing alone. However, this does not work as only 'Play Together' is functional, which required assistance for the player to press the correct button. When creating the lobby, the player received minor assistance to speed things up, as they seemed to understand what needed to be done before being told. It wasn't immediately clear to the player which team they should join.
 
-When the game started the player seemed to be pretty impressed? the player seemed to quickly notice he could click on the monitors and laptop but as to waht to do with them wasn't immediately clear based on the way they interacted with the world. once the player knew they could press on buttons on the monitors they didn't immediately know which monitor to start with. once the player started the game on the correct monitor they seemed to immediately cath on as to what they were supposed to do.
+Once the game started, the player seemed to be pretty impressed. They quickly noticed they could click on the monitors and laptop, but it wasn't immediately clear how to interact with them. The player didn't know which monitor to start with after discovering they could press buttons on them. However, once the player started the game on the correct monitor, they immediately caught on to what they were supposed to do.
 
-once the popup came into view after the player answered incorrectly they tried pressing the "afwijzen" button which did not work as only the cross button closes it, they were also confused as to why the answer they chose was incorrect as it seemed quite obvious to them that the answer they chose would be correct. it also seemed that the buttons on the taskbar were seen as mere decorations since there was nothing indicating they could be pressed.
+When the popup appeared after the player answered incorrectly, they tried pressing the 'Afwijzen' button, which didn't work as only the cross button closed it. They were also confused as to why the chosen answer was incorrect, as it seemed quite obvious to them that it would be correct. The buttons on the taskbar were seen as mere decorations since there was nothing indicating they could be pressed.
 
-when reading the facts and mails most of them were clear to the player what they meant. the user said they were quite fixated on the main screen and answering it's questions resulting in them not thinking of looking at the environment. the player accidentally discovered the tips phone causing them surprise when the sound played but understood it's purpose clearly. player also had to be guided to the settings page for social media. time seemed to be nearly up before having enough correct answers.
+While reading the facts and emails, most of them were clear to the player in terms of meaning. The player admitted being fixated on the main screen and answering its questions, resulting in them not considering exploring the environment. The player accidentally discovered the tips phone, which surprised them when the sound played, but they understood its purpose clearly. The player also needed guidance to find the settings page for social media. Time was nearly up before they had enough correct answers.
+
+
 
 
 Positive Feedback:
