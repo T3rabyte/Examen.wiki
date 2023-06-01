@@ -128,6 +128,7 @@ In summary, the team experienced improved collaboration and made significant pro
 
 Conclusie:
 
+In summary, the team demonstrated positive aspects such as improved communication, problem-solving, collaboration, and successful completion of art assets. However, there are areas for improvement, including concept visualization, task prioritization, documentation, planning, scoping, communication between artists and developers, meeting deadlines, and starting finishing tasks earlier to minimize stress. Addressing these areas will contribute to a more efficient and successful game development process.
 
 
 # Sprint Presentations
