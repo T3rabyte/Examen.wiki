@@ -126,7 +126,7 @@ In summary, the team experienced improved collaboration and made significant pro
 * reily: Overleg en communicatie.
 * olaf: Goed hebben besproken wat we nu wilde doen dus ons concept is ook sterker deze keer.
 
-Conclusie:
+Conclusion:
 
 In summary, the team demonstrated positive aspects such as improved communication, problem-solving, collaboration, and successful completion of art assets. However, there are areas for improvement, including concept visualization, task prioritization, documentation, planning, scoping, communication between artists and developers, meeting deadlines, and starting finishing tasks earlier to minimize stress. Addressing these areas will contribute to a more efficient and successful game development process.
 
