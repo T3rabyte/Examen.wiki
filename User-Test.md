@@ -82,19 +82,44 @@ conclusion:
 >tester was given no prior experience or context on the game
 
 
+Once in the main menu, the player tried pressing the "play alone" button, which didn't do anything since the only way to start the game during testing was by creating a multiplayer lobby. The player had to ask whether they needed to fill in a player name or not. Their attention seemed focused on the quick join field, and they had to be told to press the "create room" button. The player also asked about the type of room they created and had to be explained what a "room" means in the context of multiplayer games. Upon entering the team select menu, the player was informed about choosing a team, and they understood the process without requiring explicit instructions. They also grasped how to start the game once they had selected a team and did not need guidance for this.
 
+Once in the game, the player's initial action was clicking on the laptop, finding the mock social media page amusing. However, they were uncertain about what to do next without further guidance. They discovered on their own that the right mouse button exited the screen, which led them to realize they needed to click on the monitors. The first monitor they clicked after the laptop was the one with the "start" button, indicating to them that it was the next logical step. When encountering an incorrect answer, they understood they had to dismiss it but weren't immediately sure how to do so based on the test footage. Their first instinct was to go to the cross button in the corner, but they felt unsure if that was the correct action and sought clarification. When asked if they understood why they got it wrong, they expressed their desire for an explanation.
+
+Regarding the little buttons on the taskbar, the player needed to be informed that they were clickable. Upon opening the antivirus, they inquired about the reasons for installation and how to determine its legitimacy. In response, it was explained that the antivirus was installed by the system manager, which prompted the player to suggest providing an explanation to clarify this.
+
+Due to the simplistic nature of the quiz system and the shared framework with the mail system, the player immediately knew how to answer emails. However, when they selected a wrong answer, they expressed a desire to understand why it was incorrect. When instructed to click on the phone to access tips, they expressed appreciation for this feature. The player approved of the social media page game mechanic. They also mentioned that it would be helpful to receive information about the purpose of the tasks and why accuracy is crucial.
 
 Positive Feedback:
 
-* Looks were really good
-* simple compact game
-* Gameplay loop was approved by user
-* liked the phone
-* liked the antivirus installer
-
+* cleverly made
+* likes that you learn from it
+ 
 Negative Feedback:
 
 * not immediately clear what to do
 * no feedback on as to why what they chose was wrong
+* legitimacy of antivirus not clear
+* why the player is doing these tasks is not clear
 
 conclusion: 
+
+* The "Play Alone" button in the main menu does not function, causing confusion for players who want to play solo.
+Clear instructions are needed for filling in the player name and navigating the lobby creation process.
+
+* Some players may tend to focus on the quick join field and may need guidance to locate the "create room" button.
+For some people an explanation about the concept of a "room" in multiplayer games is necessary for better understanding.
+
+* Player understand the process of choosing a team and starting the game without explicit instructions.
+The laptop and mock social media page capture the player's attention, but further guidance is required to proceed.
+
+* Clear instructions are needed for dismissing incorrect answers and understanding the correct action.
+The clickable nature of buttons on the taskbar should be highlighted to avoid confusion.
+
+* The purpose and legitimacy of the antivirus should be explained to the player.
+
+* The quiz and email systems are easily understandable, but players desire feedback on incorrect answers.
+
+* The inclusion of tips accessed through the phone is well-received by the player.
+
+* Providing information about the tasks' objectives and the importance of accuracy would maybe enhance the player's experience.
