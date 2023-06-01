@@ -35,7 +35,21 @@ We track our daily stand ups and stand down in a different document in order to 
 * olaf: Communicatie verbeteren en op de hoogte zijn waar iedereen mee bezig is. De Stand-ups wat beter maken en zorgen dat ook iedereen er is. Qua werk zal er niet veel veranderen aangezien alles al volgens de planning ging.
 
 
-Conclusie:
+Conclusion: 
+
+Positive work outcomes: The work performed during the sprint was satisfactory, and a large part of the employee's main gameplay loop was completed. A good base was established, props were created, and a working demo was developed. The client responded positively to the demo and the overall design of the game. 
+
+
+Communication challenges: Communication within the team appears to be an ongoing issue. There is a lack of clarity regarding the progress of individual team members' work. It is suggested that team members should be more proactive in pointing out issues and asking questions when necessary. The lack of communication also affects attendance and punctuality, as some team members struggle to come to school on time or at all. 
+
+
+Personal circumstances: One team member was sick for two weeks, which affected their ability to show progress and communicate effectively. It is implied that more proactive communication could have been beneficial during this time.
+
+
+Meeting deadlines: Despite the communication challenges, it is mentioned that no one has had problems with meeting the set deadlines so far. This implies that despite the communication issues, individual team members have been able to deliver their work on time.
+
+
+In summary, while the work performed and client response were positive, the team needs to address the ongoing communication challenges and improve transparency regarding work progress. Additionally, attendance and punctuality issues within the team should be addressed to foster a more collaborative and productive environment.
 
 
 ## Sprint 2 Retrospective
@@ -68,8 +82,19 @@ Helaas missen we een developer. Die is namelijk gestopt, dit zorgt dat we minder
 * reily: De game een mooi geheel maken. De game moet gepolished zijn. Ook gaan we onze laatste plannen toevoegen. We maken er een mooi eind resultaat van
 * olaf: Communicatie verbeteren en op de hoogte zijn waar iedereen mee bezig is. De Stand-ups wat beter maken en zorgen dat ook iedereen er is. Qua werk zal er niet veel veranderen aangezien alles al volgens de planning ging.
 
-Conclusie:
+Conclusion:
 
+Improved collaboration: Compared to the previous sprint, collaboration within the team significantly improved. Team members communicated more frequently and efficiently, sharing their work with each other online. This increased collaboration allowed the team to progress from a basic concept to a bigger picture of the game. There is also a shared understanding among team members regarding the tasks to be completed in Sprint 3.
+
+Satisfactory work and progress: The team expressed satisfaction with the work done on the base game. They were able to accomplish a substantial amount of work and assemble various elements successfully.
+
+Lack of insight into project progress: Despite having an up-to-date Trello board, the team found it challenging to estimate the overall progress of the project. This indicates a need for more transparency and clearer tracking of the project's advancement.
+
+Communication challenges: Communication between the artists was described as very good, but there were some areas where communication between artists and developers needed improvement. The departure of a developer affected the team's ambition and progress, highlighting the need for contingency plans when team members are unavailable. Additionally, there is a suggestion to prioritize finishing and polishing features rather than focusing on ambitious features that may not be completed by the project's end.
+
+Continued communication: Communication remains an area for improvement, suggesting the need for ongoing efforts to ensure effective collaboration.
+
+In summary, the team experienced improved collaboration and made significant progress during this sprint. However, challenges related to project progress estimation, communication between artists and developers, and the departure of a developer impacted the team's ambitions and productivity. It is crucial to address these challenges by enhancing project tracking, refining communication channels, and developing contingency plans for potential disruptions.
 
 ## Sprint 3 Retrospective
 
