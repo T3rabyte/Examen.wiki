@@ -57,21 +57,50 @@ conclusion:
 >tester was given no prior experience or context on the game
 
 
+Once in the main menu, the player attempted to press the "play alone" button, which had no functionality since the only way to start the game during testing was by creating a multiplayer lobby. Upon reviewing the footage, it was evident that the player became quite confused upon entering the lobby menu and required guidance for each step. This suggests that older individuals with limited computer experience beyond basic web browsing and documentation may need assistance. When faced with the task of selecting a team, it wasn't immediately clear to the player that they needed to switch from the neutral team, and they attempted to start the game without doing so. The addition of a warning message that popped up was beneficial as it clarified the need to choose a team. Eventually, the player managed to comprehend the process of selecting a team after a few seconds of contemplation without any assistance.
+
+Upon entering the game, the player considered the possibility of clicking but was uncertain and sought clarification. The UI of the quiz was easily understandable to them, and they didn't require an explanation to get started. However, when providing an incorrect answer, they inquired about the reason behind its inaccuracy since the game itself does not offer an explanation. The player managed to close the popup without any assistance. When accessing the social media page, they expressed enthusiasm about its cool and clever design. Once inside the page, the player needed guidance on the subsequent actions to take. There was a privacy page with text indicating that enabling it would allow unknown individuals to view the account's content, along with a switch that the player could toggle to set it as private. This text seemed contradictory, so it would be better to have the privacy setting enabled by default, with the option to disable it for the desired effect. The player had to be directed towards the taskbar buttons and open the antivirus installer. They were unsure if they could perform any other actions while the antivirus was being installed. Additionally, the player seemed to overlook the phone unless specifically guided towards it.
+
+The player mentioned that without guidance, it would have taken them a considerable amount of time to figure out all the game's mechanics and features.
+
 
 Positive Feedback:
 
-* Looks were really good
-* simple compact game
-* Gameplay loop was approved by user
-* liked the phone
-* liked the antivirus installer
+* cleverly made
+* cool design
+* once explanation has been given the game is clear
 
 Negative Feedback:
 
 * not immediately clear what to do
 * no feedback on as to why what they chose was wrong
+* controls not immediately clear
 
 conclusion: 
+
+* Older individuals with limited computer experience may require assistance navigating through the game's menus and understanding its mechanics.
+
+* Clear instructions and guidance are necessary to help players understand the game's objectives and how to proceed.
+
+* Providing explanations for incorrect answers in the quiz system would enhance the player's understanding and improve their experience.
+
+* The addition of a warning message when trying to start the game without selecting a team was effective in clarifying the requirement.
+
+* The social media page and its design were well-received by the player, indicating a positive engagement with the game's features.
+
+* The player appreciated the interactive elements of the game, such as being able to click on monitors and laptops.
+
+* Clarifying the purpose and legitimacy of certain in-game elements, such as the antivirus installation, would alleviate player confusion.
+
+* The player's attention was initially focused on the quick join field, indicating the need for clear instructions on creating a multiplayer lobby.
+
+* The player requested more information on the tasks and their significance within the game, suggesting the need for clearer context and explanations.
+
+* The player's ability to understand and navigate the email system and answer emails indicates an intuitive design.
+
+* The player's positive response to the phone tips indicates the effectiveness of providing helpful hints within the game.
+
+* The player felt that without guidance, it would have taken them a significant amount of time to comprehend the game's mechanics.
 
 
 ## User Test by Miguel
