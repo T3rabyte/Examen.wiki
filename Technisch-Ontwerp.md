@@ -20,6 +20,7 @@ More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Exa
 # Lobby & MP system
 This aspect of the game uses Fishnet, we chose fishnet because it suited our needs the best. This feature took the longest to complete because of it's sheer complexity which we severely underestimated at the time we started our project, we only realised how much time it took during the second sprint which was also where we decided to change to unity relay but not stop focusing on it which was something we should have done to free up time for other aspects of the game.
 
-![image](https://github.com/T3rabyte/Examen/assets/58071327/3c5211d8-22c4-4140-84b6-d462c7bb38f6)
-![image](https://github.com/T3rabyte/Examen/assets/58071327/f75fb5ef-ad0c-4064-b659-e63fff647b91)
-![image](https://github.com/T3rabyte/Examen/assets/58071327/af822e86-c1ff-4634-8b87-ddf18323cfdb)
+https://camo.githubusercontent.com/949fc80f315ab1d7767fd26a8d7559d595f5ba7ce36fb451a27fac13d938b2f8/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f313038393833353339353039383836393832322f313131303137393634353834353935303437342f657a6769662e636f6d2d766964656f2d746f2d6769662e676966
+https://camo.githubusercontent.com/955318b00a6d3684771445c90f07c999fd2fde6be353d52fe59874903483231c/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f313038393833353339353039383836393832322f313131303138303530363532353531393931322f657a6769662e636f6d2d766964656f2d746f2d6769665f312e676966
+https://camo.githubusercontent.com/228605b2c938cf5e81cca8be0ac594d9449a0924a06af2d74a8977afcbe51cb1/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f313038393833353339353039383836393832322f313131303138383239383732343434323139342f657a6769662e636f6d2d766964656f2d746f2d6769665f322e676966
+
