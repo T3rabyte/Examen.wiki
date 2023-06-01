@@ -130,6 +130,30 @@ Conclusion:
 
 In summary, the team demonstrated positive aspects such as improved communication, problem-solving, collaboration, and successful completion of art assets. However, there are areas for improvement, including concept visualization, task prioritization, documentation, planning, scoping, communication between artists and developers, meeting deadlines, and starting finishing tasks earlier to minimize stress. Addressing these areas will contribute to a more efficient and successful game development process.
 
+## product en werkwijzen retrospective
+Terugblik Verslag: Werkwijze en Productbespreking met Teun
+
+Inleiding:
+
+Tijdens onze retrospective bespraken Teun en ik de werkwijze en het product zelf. Dit rapport vat onze bevindingen samen en stelt oplossingen voor verbetering voor.
+
+UI & Gameplay:
+
+Wat het menu betreft, werd het over het algemeen goed ontvangen. Een punt van feedback was echter het ontbreken van een skip-knop voor het inleidende gedeelte. Hierdoor kunnen gebruikers de introductie omzeilen als ze deze al in een eerdere sessie hebben bekeken, waardoor hun algehele ervaring wordt verbeterd.
+Het menu is voor mij duidelijk, maar dat kan komen door mijn betrokkenheid bij de ontwikkeling ervan. We hielden ons aan de richtlijnen van de gemeente Amsterdam, die tevreden was over het concept, de visuele aantrekkingskracht en de uitvoering. We merkten echter dat het spelmechanisme overweldigend begon te worden. Om dit aan te pakken, heb ik besloten om ze optionele extra's te maken in plaats van verplichte taken om te winnen. We kregen ook feedback tijdens sprintreviews en gebruikerstesten die een gebrek aan duidelijkheid in het begrijpen van de doelstellingen aangaven. Om dit aan te pakken, stellen we voor om tips om te zetten in een trainingshandleiding met stapsgewijze instructies.
+
+Werkwijzen:
+
+Onze werkwijze bracht verschillende uitdagingen aan het licht. De communicatie miste vaak duidelijkheid, wat leidde tot misverstanden en gemiste verwachtingen. Rollen en verantwoordelijkheden waren niet duidelijk gedefinieerd, wat resulteerde in taakselectie op basis van persoonlijke voorkeur in plaats van strategische toewijzing. De verstrekte richtlijnen werden als te basaal beschouwd, waardoor er ruimte was voor interpretatie. Stand-up meetings bestonden voornamelijk uit taakupdates zonder expliciete doelstellingen en verwachte voltooiing. Het opnemen van stand-down-bijeenkomsten om individuele voortgang en plannen voor de volgende dag samen te vatten, zou dit probleem kunnen helpen oplossen. Bovendien zou het vaststellen van duidelijke deadlines voor geprioriteerde monteurs en activa helpen bij het plannen van taken over meerdere sprints. Dit zou een beter tijdbeheer mogelijk maken en de beslissing vergemakkelijken om functies indien nodig te verwijderen of te verkleinen.
+
+Voorgestelde oplossingen:
+
+Om de gebruikerservaring te verbeteren, stellen we voor om een skip-knop op te nemen in het inleidende gedeelte van het menu. Dit zou gebruikers de mogelijkheid bieden om de introductie over te slaan als ze deze al hebben bekeken, waardoor redundantie wordt verminderd en de bruikbaarheid wordt verbeterd. Daarnaast raden we aan om een diagram-pop-up in de game te implementeren die bedieningselementen en eenvoudige objecten weergeeft. Dit visuele hulpmiddel helpt spelers om verbanden te leggen tussen objecten en besturingselementen, en feedback over duidelijkheid aan te pakken. Bovendien zou het omzetten van tips in een interactieve tutorial of introductie duidelijkere instructies geven over hoe verder te gaan in het spel. Teun raadde ook aan om een kader of infotekst toe te voegen die interactieve objecten markeert wanneer je er met de muis overheen beweegt, wat de begeleiding en het begrip van de gebruiker verder verbetert.
+
+Conclusie:
+
+Tot slot hebben onze retrospectieve punten voor verbetering in zowel onze werkwijze als het product naar voren gebracht. Door de voorgestelde oplossingen op te nemen, zoals de skip-knop, diagram pop-up, interactieve zelfstudie en objectmarkering, kunnen we de gebruikerservaring verbeteren en duidelijkheidsproblemen verminderen. Bovendien zullen het verfijnen van onze communicatiepraktijken, het verduidelijken van rollen en verantwoordelijkheden en het implementeren van stand-down meetings bijdragen aan een efficiënter en productiever ontwikkelingsproces. Door deze verbeteringen streven we ernaar een meer gepolijst en gebruiksvriendelijker product te leveren.
+
 
 # Sprint Presentations
 Sprint Review 1:
