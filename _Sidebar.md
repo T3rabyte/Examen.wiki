@@ -13,7 +13,6 @@
 * [🕹 User Test](https://github.com/T3rabyte/Examen/wiki/User-Test)
 ## Dev Documentation
 * [📧❓ quiz & Mail System](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
-* [🐦 Social media](https://github.com/T3rabyte/Examen/wiki/Social-media)
 * [💡 tips](https://github.com/T3rabyte/Examen/wiki/tips)
 * [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/AV-&-Popup)
 * [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/Lobby)
