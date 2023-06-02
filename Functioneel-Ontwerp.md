@@ -37,6 +37,12 @@ The core gameplay focuses on combining educational elements with interactive gam
 
 * Quiz Gameplay: Players engage in quizzes presented as emails and a simulated work environment. They need to explore the room, click on different monitors, and interact with objects to answer questions related to cybersecurity risks and data breaches.
 
+* introduction phone call: we decided to edit the tips system to play all sound files in chronological order at the beginning of a new session so it explains to the player what they have to do once in game which we realised during the usertests that it was was something players really wanted because they didn't know what to do.
+
+* glowing border around interactable objects when hovering over them: this feature was added to make it clear to the player what objects they need to interact with to do the tasks they need to do which were explained in the introduction phone call. we chose to do this because in usertests although players were explained to what to do they didn't know how to do it and or where.
+
+* controls page: players weren't aware of the controls so we decided it's best if we added a page that in simple diagrams/images explains the controls  to the player and what the controls do. 
+
 * Feedback: if the player makes a mistake they will get feedback on as to why what they selected was wrong through a mock virus popup that has a text field in it containing the explanation.
 
 * Intro skip: because it could be annoying for those wanting to replay the game many times we decided to add the ability to skip the intro cinematic so the player isn't forced to watch it every. single. time.
