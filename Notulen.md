@@ -264,8 +264,9 @@ week 5
 week 1
 * Documentation
 * Usertests
-* tutorial
-* feedback
+* controls page
+* feedback system
+* 
 
 # Sprint polish
 
@@ -307,21 +308,25 @@ aftw
 
 ### Sprint 2 Review:
 
-summ
+we hebben wat feedback gekregen van de klant, niet veel positiefs en een paar negative. ook vroeg de klant wat dingen aan ons. klant was wel teevreden over het gehele product tot nu toe.
 
 Positive Feedback:
 
-* .
-* .
-* .
+-office is goed, niet te heftig en mooie kleuren
 
 Negative Feedback:
 
-* .
-* .
-* .
+- er zijn teveel extra's die onduidelijk zijn
+- kennis moet meer
+- meer random namen van meer afkomsten
 
-aftw
+Questions:
+
+- kunnen de rollen random zijn?
+- zou zelf voices willen doen
+- zijn er meer manieren van kennis krijgen?
+
+De klant vond het level design zeer leuk maar qua gameplay vonden ze het iets te veel zonder uitleg en wouden meer namen van verschillende afkomsten zodat iedereen zich gerepresenteerd voelt. klant had interesse in zelf stemmen in te spreken en was voor dit van disndag tot donderdag de week na deze sprint review beschikbaar
 
 ### Sprint 3 Review:
 
