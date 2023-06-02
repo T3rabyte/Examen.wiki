@@ -24,6 +24,14 @@ By incorporating this feedback mechanism, we aim to enhance the overall learning
 
 More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
 
+# intro cinematic
+
+## 1st version
+in this version the intro cinematic always plays at the beginning of the game and has to be watched until completion
+
+## 2nd version
+in this version we added the ability to skip it and added a UI element notifying the player of this. we decided to add this becausee after looking back at the product we had in the retrospective and during usertests we realised how annoying it can be to have to watch it for nteenth time even if the cinematic was well received.
+
 # Lobby & MP system
 This aspect of the game uses Fishnet, we chose fishnet because it suited our needs the best. This feature took the longest to complete because of it's sheer complexity which we severely underestimated at the time we started our project, we only realised how much time it took during the second sprint which was also where we decided to change to unity relay but not stop focusing on it which was something we should have done to free up time for other aspects of the game.
 
