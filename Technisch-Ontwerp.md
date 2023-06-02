@@ -13,6 +13,13 @@ Later when we thought of the emails system we reused the framework from the quiz
 ## 2nd version
 because of our findings in the initial version we decided to change it to use JSON to fetch the text we needed from separate filees put in StreamingAssets which did allow for markup and made it easier to set the true or false values since it gave a better overview of which is what.
 
+## 3rd version
+We have incorporated a valuable feedback mechanism based on user tests, where participants expressed their desire to receive feedback regarding their incorrect answer choices. They emphasized that such feedback would greatly enhance their learning experience, allowing them to understand their mistakes better and gain insight into the appropriate actions to take. To address this feedback, we have leveraged our existing popup mechanic, which enables a popup GameObject to appear whenever an incorrect answer is selected. To facilitate this implementation, we have extended the functionality of the existing script to accept an additional argument for feedback.
+
+In order to provide the necessary feedback, we have utilized the JSON explanation field, which already contains relevant information for each statement. We have integrated this information into the newly added text field on the popup, ensuring that it displays the explanation associated with the loaded statement from the array. Consequently, whenever a new statement is presented to the user, the corresponding explanation is automatically retrieved from the JSON data and displayed in the text field of the popup. This approach ensures that users receive immediate and informative feedback to help them comprehend their errors and guide their future decision-making process effectively.
+
+By incorporating this feedback mechanism, we aim to enhance the overall learning experience of users, enabling them to grow from their mistakes and develop a deeper understanding of the subject matter. This iterative improvement aligns with our commitment to user-centered design and continuous enhancement of the quiz application.
+
 
 
 More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
