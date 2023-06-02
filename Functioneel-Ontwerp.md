@@ -39,6 +39,8 @@ The core gameplay focuses on combining educational elements with interactive gam
 
 * Feedback: if the player makes a mistake they will get feedback on as to why what they selected was wrong through a mock virus popup that has a text field in it containing the explanation.
 
+* Intro skip: because it could be annoying for those wanting to replay the game many times we decided to add the ability to skip the intro cinematic so the player isn't forced to watch it every. single. time.
+
 * Exploration and Interaction: The game allows players to explore a room, interact with different elements, such as monitors, phones, and laptops, to gather information, receive tips, and adjust privacy settings. Clicking on objects triggers actions and reveals important details.
 
 * Problem-Solving: The gameplay involves answering questions related to cybersecurity and data privacy. Players must apply their knowledge (gained through playing the game) and critical thinking to progress through the game and successfully complete tasks.
