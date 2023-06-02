@@ -37,7 +37,7 @@ The core gameplay focuses on combining educational elements with interactive gam
 
 * Quiz Gameplay: Players engage in quizzes presented as emails and a simulated work environment. They need to explore the room, click on different monitors, and interact with objects to answer questions related to cybersecurity risks and data breaches.
 
-* Feedback: if the player makes a mistake they will get feedback on as to why what they selected was wrong
+* Feedback: if the player makes a mistake they will get feedback on as to why what they selected was wrong through a mock virus popup that has a text field in it containing the explanation.
 
 * Exploration and Interaction: The game allows players to explore a room, interact with different elements, such as monitors, phones, and laptops, to gather information, receive tips, and adjust privacy settings. Clicking on objects triggers actions and reveals important details.
 
