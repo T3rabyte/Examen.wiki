@@ -152,7 +152,7 @@ Om de gebruikerservaring te verbeteren, stellen we voor om een skip-knop op te n
 
 ### Conclusie:
 
-Tot slot hebben onze retrospectieve punten voor verbetering in zowel onze werkwijze als het product naar voren gebracht. Door de voorgestelde oplossingen op te nemen, zoals de skip-knop, diagram pop-up, interactieve zelfstudie en objectmarkering, kunnen we de gebruikerservaring verbeteren en duidelijkheidsproblemen verminderen. Bovendien zullen het verfijnen van onze communicatiepraktijken, het verduidelijken van rollen en verantwoordelijkheden en het implementeren van stand-down meetings bijdragen aan een efficiënter en productiever ontwikkelingsproces. Door deze verbeteringen streven we ernaar een meer gepolished en gebruiksvriendelijker product te leveren.
+Tot slot hebben onze retrospectieve punten voor verbetering in zowel onze werkwijze als het product naar voren gebracht. Door de voorgestelde oplossingen op te nemen, zoals de skip-knop, diagram pop-up, interactieve zelfstudie en objectmarkering, kunnen we de gebruikerservaring verbeteren en duidelijkheidsproblemen verminderen. Bovendien zullen het verfijnen van onze communicatiepraktijken, het verduidelijken van rollen en verantwoordelijkheden en het implementeren van stand-down, en duidelijke stand up meetings bijdragen aan een efficiënter en productiever ontwikkelingsproces. Door deze verbeteringen streven we ernaar een meer gepolished en gebruiksvriendelijker product te leveren.
 
 
 # Sprint Presentations
@@ -266,7 +266,10 @@ week 1
 * Usertests
 * controls page
 * feedback system
-* 
+* intro skip
+* single player
+* task explanation phone call
+* border around interactable objects
 
 # Sprint polish
 
