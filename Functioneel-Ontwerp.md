@@ -142,11 +142,12 @@ This will be the player's most interacted element. True(forward) and false(delet
     * true and false buttons
     * Antivirus
     * popup
-    * feedback
+      * feedback on incorrect answer
 * Timer
 * mails
     * forward and delete buttons
     * Popup
+      * feedback on incorrect answer
 * Social media
     * settings
         * private on/off
