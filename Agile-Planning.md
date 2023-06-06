@@ -46,6 +46,9 @@ To know what needs to be done make userstories. following are some examples on h
 
 The sprint review will be conducted at the end of each sprint to evaluate the completed features and gather feedback from stakeholders. It will involve a demonstration of the game's functionality, followed by a discussion about any necessary improvements or adjustments.
 
+## stand-ups and stand-downs
+Well executed standups and stand-downs can make it clear to everyone in the team who is working on what, what their progress is, and what has been done for the day.
+
 ## Sprint Retrospective
 
 The sprint retrospective will be held at the end of each sprint to reflect on the team's performance and identify areas for improvement. It will involve an open discussion about what went well, what could have been done better, and actionable steps to enhance the development process in future sprints.
