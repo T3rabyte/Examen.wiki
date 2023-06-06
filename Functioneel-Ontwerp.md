@@ -61,6 +61,7 @@ The player will Look around a room to interact with relevant Objects. The object
 Players will select a Game Mode to do their tasks in. The Modes consist of the following:
 
 * Single Player
+* Multiplayer (WIP)
 
 ## Objects
 Monitor
@@ -98,7 +99,7 @@ This will be the very first screen the player will see, from here they can navig
 ### Gamemodes
 This will be where the player can select which game mode they want to do. The tutorial game mode will guide the player through the basics of the game so they are up to speed when they wish to play the full game in the unguided single player mode.
 
-* Tutorial
+* Multiplayer (WIP)
 * Single Player
 
 ## Create/join lobby screen
