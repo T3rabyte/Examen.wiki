@@ -29,5 +29,8 @@
 
 * Serious Purpose and Advergame Elements: The game serves as an advergame, combining entertainment with a serious purpose of educating players about cybersecurity. It aims to promote awareness and understanding of online security threats and best practices.
 
+### reasons for extra features from redemption sprint
+After considering the various features we had brainstormed, we made the decision to exclude the background audio feature. We felt that it wouldn't significantly enhance the gameplay experience, unlike other aspects such as providing player feedback. The features we ultimately added were chosen because we firmly believed they were essential in elevating the game to a level that would satisfy our customer.
+
 ## Platform
 * PC is the platform we chose due to time constraints, making development easier, easier for them to put on their work environment to give the employees access to it, and the fact that we researched and found out most of the employees of Municipality of Amsterdam have experience with at least the basic operation of a PC.
