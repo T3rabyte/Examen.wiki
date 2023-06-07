@@ -16,5 +16,5 @@
 * [💡 tips](https://github.com/T3rabyte/Examen/wiki/tips)
 * [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/AV-&-Popup)
 * [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/Lobby)
-* [👥 MP](https://github.com/T3rabyte/Examen/wiki/MP)
+* [👥 MultiPlayer](https://github.com/T3rabyte/Examen/wiki/MP)
 * [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/Input)
