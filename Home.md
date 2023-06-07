@@ -11,4 +11,11 @@
 * [📜 Pipeline](https://github.com/T3rabyte/Examen/wiki/Agile-Planning)
 * [🕹 User Test](https://github.com/T3rabyte/Examen/wiki/User-Test)
 
+## Dev Documentation
+* [📧❓ quiz & Mail System](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
+* [💡 tips](https://github.com/T3rabyte/Examen/wiki/tips)
+* [👥 MultiPlayer](https://github.com/T3rabyte/Examen/wiki/MultiPlayer)
+* [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/Input)
+
+
 *KernTaken:* [Gemeente Amsterdam 2023](https://github.com/Bob-Hoogenboom/Warship/wiki/Feitelijke-Opdracht-KonMarine-2023)
