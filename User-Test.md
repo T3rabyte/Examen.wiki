@@ -50,7 +50,7 @@ conclusion:
 - maybe change the "afwijzen" text to a button that closes the popup too.
 
 ## User Test by Miguel
-- Name tester: EJ
+- Name tester: Evert Jan
 - Date: 31-05-2023, 19:30
 - Version: 1.0.0
 
