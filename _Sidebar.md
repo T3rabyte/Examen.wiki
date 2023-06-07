@@ -14,7 +14,7 @@
 ## Dev Documentation
 * [📧❓ quiz & Mail System](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
 * [💡 tips](https://github.com/T3rabyte/Examen/wiki/tips)
-* [👾 AV & popup](https://github.com/T3rabyte/Examen/wiki/AV-&-Popup)
+* [👾 Feedback](https://github.com/T3rabyte/Examen/wiki/AV-&-Popup)
 * [🛋️Lobby](https://github.com/T3rabyte/Examen/wiki/Lobby)
 * [👥 MultiPlayer](https://github.com/T3rabyte/Examen/wiki/MP)
 * [🖱️ Input](https://github.com/T3rabyte/Examen/wiki/Input)
