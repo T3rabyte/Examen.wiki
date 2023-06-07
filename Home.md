@@ -9,6 +9,6 @@
 * [🖥 Code Conventions](https://github.com/T3rabyte/Examen/wiki/Code-Conventions)
 * [🗓 Agile Planning](https://github.com/T3rabyte/Examen/wiki/Agile-Planning)
 * [📜 Pipeline](https://github.com/T3rabyte/Examen/wiki/Agile-Planning)
-* [🕹 User Test](https://github.com/T3rabyte/Examen/wiki/User-Tests)
+* [🕹 User Test](https://github.com/T3rabyte/Examen/wiki/User-Test)
 
 *KernTaken:* [Gemeente Amsterdam 2023](https://github.com/Bob-Hoogenboom/Warship/wiki/Feitelijke-Opdracht-KonMarine-2023)
