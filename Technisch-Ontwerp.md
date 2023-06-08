@@ -20,6 +20,9 @@ In order to provide the necessary feedback, we have utilized the JSON explanatio
 
 By incorporating this feedback mechanism, we aim to enhance the overall learning experience of users, enabling them to grow from their mistakes and develop a deeper understanding of the subject matter. This iterative improvement aligns with our commitment to user-centered design and continuous enhancement of the quiz application.
 
+## 4th version
+To accommodate different reading speeds, we implemented a feature in which, after answering a question incorrectly, the game waits for the player to close the explanation before moving on to the next question. This allows players to read the explanation at their own pace and ensures they have sufficient time to comprehend the information provided.
+
 
 
 More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
