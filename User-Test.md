@@ -195,7 +195,7 @@ The player had difficulty assessing their progress in the game and expressed fru
 
 ## User Test by Miguel
 - Name tester: Annemarie
-- Date: 7-06-2023, 11:29
+- Date: 8-06-2023, 11:29
 - Version: 1.4.6
 
 >tester has played 1.0.0 and 1.4.3 before
