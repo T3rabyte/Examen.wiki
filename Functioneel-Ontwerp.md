@@ -53,6 +53,9 @@ The core gameplay focuses on combining educational elements with interactive gam
 
 * Education and Awareness: The game aims to educate players about cybersecurity risks, data breaches, and personal data protection. It provides informative content, tips, and insights to raise awareness and enhance players' understanding of these topics.
 
+* In game pause menu: 
+The in-game pause menu offers players the flexibility to pause the game at any given moment. Additionally, it provides convenient options for the player to either return to the main menu or exit the game entirely. This menu empowers players to take breaks, attend to other matters, or simply navigate through the game at their own pace.
+
 The player will Look around a room to interact with relevant Objects. The objects are monitors, a phone, and  a laptop. The player can use these objects to complete their tasks to win.
 
 ## Game Mechanics
