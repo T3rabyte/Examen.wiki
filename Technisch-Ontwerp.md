@@ -23,9 +23,12 @@ By incorporating this feedback mechanism, we aim to enhance the overall learning
 ## 4th version
 To accommodate different reading speeds, we implemented a feature in which, after answering a question incorrectly, the game waits for the player to close the explanation before moving on to the next question. This allows players to read the explanation at their own pace and ensures they have sufficient time to comprehend the information provided.
 
-
-
 More detail can be found in [quiz & Mail system](https://github.com/T3rabyte/Examen/wiki/quiz-&-Mail-system)
+
+We also added a system for the user to add, edit and remove questions and emails from the game. Due to the passing of time certain cyber risks might become a bigger problem or hackers find different ways to hack people. Since we won't be able to keep updating the game with these things in mind its now possible for the user to do it through the game and not by editing a file in a maybe hard to reach location in a coding language they might not understand. They can find this by pressing options in the main menu.
+
+To make it easier for people to understand what objects they can interact with we added a system that shows the outline of intractable objects when they hover over such object. This should give clearer feedback to what object they can interact with.
+
 
 # intro cinematic
 
