@@ -1,5 +1,5 @@
 # General
-To make it easier on the player we decided to put in a phone that plays audio of a phone call in which the person called will randomly give one of 6 tips pertaining to what you have to do per time you use it.
+In order to enhance the player's experience, we implemented a phone feature that plays audio recordings simulating phone calls. Within these calls, a person randomly provides one of six tips related to the current objectives. This addition aims to assist the player by offering valuable guidance whenever the phone is used. By incorporating this feature, we strive to make the game more user-friendly and provide the player with helpful information to progress effectively.
 
 ## Tips
 
