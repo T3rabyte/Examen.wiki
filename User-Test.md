@@ -192,3 +192,24 @@ The player had difficulty assessing their progress in the game and expressed fru
 * Clearly communicate the number of questions the player needs to answer, either through a counter or a progress indicator.
 * Evaluate and adjust color choices to ensure they are more visually appealing and intuitive for the players.
 
+
+## User Test by Miguel
+- Name tester: Justin
+- Date: 7-06-2023, 21:38
+- Version: 1.4.6
+
+>tester has played 1.0.0 and 1.4.3 before
+
+
+
+Positive Feedback:
+
+* 
+
+ 
+Negative Feedback:
+
+* 
+
+conclusion: 
+
