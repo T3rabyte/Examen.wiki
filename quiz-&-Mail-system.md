@@ -27,6 +27,26 @@ public class QuestionData
 
 ```
 
+snippet of the JSON, there is more but this is enough to make it clear what it does
+```JSON
+{
+	
+	"questions": [
+		{
+		  "fact": "Hackers kunnen toegang krijgen tot uw persoonlijke gegevens door uw wachtwoord te raden.",
+		  "isTrue": true,
+		  "explanation": "Deze feit is waar omdat hackers toegang kunnen krijgen tot persoonlijke informatie door wachtwoorden te raden vanwege veelvoorkomende kwetsbaarheden. Zwakke wachtwoorden, hergebruik van wachtwoorden voor verschillende accounts, social engineering-tactieken en aanvallen met brute kracht dragen allemaal bij aan het risico."
+		},
+		{
+		  "fact": "Biometrische authenticatie is altijd veiliger dan het gebruik van een wachtwoord.",
+		  "isTrue": false,
+		  "explanation": "De bewering is niet helemaal waar, want hoewel biometrische authenticatie bepaalde voordelen heeft, is het niet altijd veiliger dan het gebruik van een wachtwoord. Biometrische gegevens kunnen worden gerepliceerd of vervalst, waardoor ze kwetsbaar zijn voor ongeoorloofde toegang. Bovendien, als biometrische gegevens worden gecompromitteerd, kunnen deze niet worden gewijzigd zoals een wachtwoord, wat een veiligheidsrisico op de lange termijn vormt."
+		}
+	]
+}
+
+```
+
 ```cs
 [System.Serializable]
 public class Question
@@ -91,6 +111,8 @@ void SetCurrentQuestion()
 
 
 # polish
+For polish we decided to change the text data to use JSON for ease of use and it allows for longer term maintenance by allowing the player to add their own questions.
+
 
 ```cs
  string filePath = Path.Combine(Application.streamingAssetsPath, "JSONText.json");
@@ -104,4 +126,37 @@ void SetCurrentQuestion()
         {
             Debug.LogError("Questions JSON file not found!");
         }
+```
+
+```cs
+[System.Serializable]
+public class Question
+{
+    public string fact;
+    public bool isTrue;
+    public string explanation;
+    
+}
+
+```
+
+
+snippet of the JSON, there is more but this is enough to make it clear what it does
+```JSON
+{
+	
+	"questions": [
+		{
+		  "fact": "Hackers kunnen toegang krijgen tot uw persoonlijke gegevens door uw wachtwoord te raden.",
+		  "isTrue": true,
+		  "explanation": "Deze feit is waar omdat hackers toegang kunnen krijgen tot persoonlijke informatie door wachtwoorden te raden vanwege veelvoorkomende kwetsbaarheden. Zwakke wachtwoorden, hergebruik van wachtwoorden voor verschillende accounts, social engineering-tactieken en aanvallen met brute kracht dragen allemaal bij aan het risico."
+		},
+		{
+		  "fact": "Biometrische authenticatie is altijd veiliger dan het gebruik van een wachtwoord.",
+		  "isTrue": false,
+		  "explanation": "De bewering is niet helemaal waar, want hoewel biometrische authenticatie bepaalde voordelen heeft, is het niet altijd veiliger dan het gebruik van een wachtwoord. Biometrische gegevens kunnen worden gerepliceerd of vervalst, waardoor ze kwetsbaar zijn voor ongeoorloofde toegang. Bovendien, als biometrische gegevens worden gecompromitteerd, kunnen deze niet worden gewijzigd zoals een wachtwoord, wat een veiligheidsrisico op de lange termijn vormt."
+		}
+	]
+}
+
 ```
