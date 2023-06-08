@@ -226,3 +226,34 @@ Overall, these observations suggest that the inclusion of the controls page and 
 * Taking into account player feedback and implementing requested features contributed to a more enjoyable gameplay experience.
  
 Addressing the negative feedback by considering alternative options for the introductory call or providing the ability to skip it may further enhance the player experience.
+
+
+
+## User Test by Teun
+- Name tester: Tom
+- Date: 9-06-2023, 18:48
+- Version: 1.4.9
+
+>tester had not seen any previous versions
+
+
+As the player started the game he initially got quite the scare when he realized his sound was turned up too high and the cinematic played too loud for him. As he quickly skipped the cut scene and checked the controls he noticed it could have been a bit more spaced out and a different font could have made it more readable. After that he made a lobby and selected medewerker as his role.
+
+Once the player loaded into the game scene and started listening to the phone's tip line he mentioned not being able to skip it or lower its volume as he found it took a long time to finish. It was clear to him how he could interact with his environment but was not aware how to actually finish the game. Only finding out after answering a lot of the question to be prompted a win screen. During the answering he appreciated the feedback to why he got some of his answers wrong, and actually learned a few new things he thought weren't harmful. After going back to the main menu screen he did point out the fact that he had to rewatch the intro cinematic although he was happy he could skip it again.
+
+
+
+Positive Feedback:
+
+* The user did not mention most of previously mentioned negative feedback
+
+ 
+Negative Feedback:
+
+* Thought there could have been some small layout adjustments to the controls page as well as a clearer font.
+* Didn't like they were unable to skip or lower the volume of the intro call explaining what to do.
+* Was not sure about needing 20 correct answers to the main questions to finish the game.
+
+conclusion: 
+This shows previous changes and additions in terms of end goal for the player has definitely improved but could receive some small adjustments.
+Also small improvements could be made to quality of live in terms of making the sound easily adjustable and adding skips.
