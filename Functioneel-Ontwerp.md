@@ -96,6 +96,12 @@ graph TD;
 ## Start Screen
 This will be the very first screen the player will see, from here they can navigate throughout the screen.
 
+## ingame pause menu
+
+After receiving feedback from user testing, it became evident that incorporating an in-game menu greatly improved the overall player experience. This menu provides essential options such as pausing the game, returning to the main menu, and quitting the game. This addition eliminates the need for players to resort to alternative methods like using the Alt+F4 key combination to exit the game abruptly. 
+
+By implementing an intuitive and accessible in-game menu, we ensure a more seamless and enjoyable experience for the players, allowing them to navigate and control the game according to their preferences.
+
 ### Gamemodes
 This will be where the player can select which game mode they want to do. The tutorial game mode will guide the player through the basics of the game so they are up to speed when they wish to play the full game in the unguided single player mode.
 
