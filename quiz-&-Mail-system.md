@@ -14,10 +14,30 @@ public Question[] questions;
 
 
 
-then when the game starts i check if the list of unanswered questions is empty or not and fill it with the contents of the questions array if it is empty. Once this has been done i get the game to pick a random question from the list we just filled. when a question is being picked we also check if the chosen question is true or not and we also check for the corresponding explanation the game will display if the player answers incorrectly. we also set the text behind each button to correct or wrong depending on which answer is correct and which one isn't.
+then when the game starts i check if the list of unanswered questions is empty or not and fill it with the contents of the questions array if it is empty. Once this has been done i get the game to pick a random question from the list we just filled. when a question is being picked we also check if the chosen question is true or not and we also check for the corresponding explanation the game will display if the player answers incorrectly. we also set the text behind each button to correct or wrong depending on which answer is correct and which one isn't. the content we use in the array in list is something we get from the QuestionData class which uses the Questions class which uses JSON and is talked more about in the Feedback area below.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/1bae5cb7-c52a-4f48-91b9-2bc0cdd8b4ca)
 
+```cs
+
+public class QuestionData
+    {
+        public Question[] questions;
+    }
+
+```
+
+```cs
+[System.Serializable]
+public class Question
+{
+    public string fact;
+    public bool isTrue;
+    public string explanation;
+    
+}
+
+```
 
 ```cs
 
@@ -71,3 +91,17 @@ void SetCurrentQuestion()
 
 
 # polish
+
+```cs
+ string filePath = Path.Combine(Application.streamingAssetsPath, "JSONText.json");
+        if (File.Exists(filePath))
+        {
+            string data = File.ReadAllText(filePath);
+            var questionData = JsonUtility.FromJson<QuestionData>(data);
+            questions = questionData.questions;
+        }
+        else
+        {
+            Debug.LogError("Questions JSON file not found!");
+        }
+```
