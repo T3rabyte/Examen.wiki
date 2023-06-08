@@ -194,7 +194,7 @@ The player had difficulty assessing their progress in the game and expressed fru
 
 
 ## User Test by Miguel
-- Name tester: Justin
+- Name tester: Annemarie
 - Date: 7-06-2023, 11:29
 - Version: 1.4.6
 
