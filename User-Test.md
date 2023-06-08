@@ -152,3 +152,43 @@ The clickable nature of buttons on the taskbar should be highlighted to avoid co
 * The inclusion of tips accessed through the phone is well-received by the player.
 
 * Providing information about the tasks' objectives and the importance of accuracy would maybe enhance the player's experience.
+
+
+
+## User Test by Miguel
+- Name tester: Justin
+- Date: 7-06-2023, 21:38
+- Version: 1.4.3
+
+>tester was given no prior experience or context on the game
+
+During the user testing session, the player did not provide any specific feedback regarding the intro cinematic. However, upon reaching the main menu, the player's initial instinct was to click on the options button. Unfortunately, due to a merge issue in this version, the options functionality was not functioning correctly. Despite this setback, the player proceeded to explore the controls section, which effectively clarified how to play the game. It was evident that the player easily understood how to access the game from the main menu, particularly in single-player mode.
+
+The first interactive object the player engaged with was the laptop featuring a social media page. The player seemed to thoroughly enjoy this aspect of the game. Notably, the toggle privacy button on the social media's settings page was intuitive and clear to the player. However, the player encountered a minor issue when attempting to click the mail icon button, as it did not have any effect since the mail area was always open. Some guidance was required to instruct the player to press the start button first. Apart from this initial confusion, the workings of the quiz system were straightforward and easily understood by the player.
+
+One area of concern arose when the player encountered a popup explaining why they had answered a question incorrectly. Unfortunately, the player did not have sufficient time to read the explanation before the next question loaded. Additionally, the player attempted to interact with the "afwijzen" button, assuming it was clickable. However, only the cross in the corner of the popup served as a button to close it.
+
+Overall, apart from the aforementioned issues, the player navigated the game smoothly and found the gameplay mechanics and interactive elements clear and engaging.
+
+
+Positive Feedback:
+
+* besides the few negative points they liked the game
+
+Special remarks:
+* found the color choices a bit questionable
+ 
+Negative Feedback:
+
+* no in game menu
+* no way to close the game without alt+F4
+* didn't know how many questions they had to answer
+
+conclusion: 
+The player had difficulty assessing their progress in the game and expressed frustration about the lack of an in-game menu for pausing, exiting, or returning to the main menu. Clearer progress indicators and the implementation of an in-game menu would greatly improve the player experience.
+
+* Implement an in-game menu allowing players to pause, return to the main menu, and exit the game more conveniently.
+* Provide a dedicated game exit button or option to improve usability.
+* Clearly communicate the number of questions the player needs to answer, either through a counter or a progress indicator.
+* Evaluate and adjust color choices to ensure they are more visually appealing and intuitive for the players.
+
