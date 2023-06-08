@@ -110,7 +110,11 @@ void SetCurrentQuestion()
 ```
 
 ## Answering
- 
+For answering the questions we use the data we got when a question was chose to check which answer is the correct one, when a correct or incorrect answer is chosen we activate the corresponding animation which reveals to the player whether they got it correct or not. if the answer is correct we award the player a point and start the transition coroutine 
+
+![image](https://github.com/T3rabyte/Examen/assets/58071327/ce85ee5d-1586-4d13-baf2-8dca33bbcb5b)
+
+
 ```cs
 public void UserSelectTrue()
     {
@@ -177,6 +181,19 @@ public void UserSelectTrue()
         }
         
     }
+```
+
+```cs
+//gives the program some time to register the next question
+    IEnumerator TransitionToNextQuestion()
+    {
+
+        yield return new WaitForSeconds(timeBetweenQuestions);
+
+        //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SetCurrentQuestion();
+    }
+
 ```
 
 
