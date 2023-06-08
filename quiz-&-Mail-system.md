@@ -1,12 +1,17 @@
 # general
-This system is the basis for our core game mechanics. We decided on a quiz style game because it's simple to understand but can still educate the player and test their knowledge about a specific subject which is exactly what Gemeente Amsterdam(municipality of Amsterdam) wanted.
+The quiz system serves as the foundation for our core game mechanics. We chose to develop a quiz-style game because it offers a straightforward and easily understandable gameplay concept. Despite its simplicity, a quiz game effectively educates the player and tests their knowledge on a specific subject. This aligns perfectly with the objectives of Gemeente Amsterdam (municipality of Amsterdam), as it meets their requirements for an engaging and educational experience.
 
 # Quiz system
-After deciding to make a quiz style game I started doing research on how to achieve this, i quickly found a tutorial that would give me the framework I needed.
+When I decided to create a quiz-style game, I began my research to find guidance on how to build it. Fortunately, I came across a helpful tutorial that provided me with the necessary framework. This tutorial became a valuable resource as it offered step-by-step instructions, saving me time and effort in figuring out the basics of the game. By following the tutorial, I was able to focus on customizing and expanding the game according to my specific requirements. This simplified the development process and resulted in the creation of an engaging quiz game.
 
 
 ## array & list
-For the quiz system i made an array that would contain all of the questions, i also made a list that would contain questions that had not been answered yet to prevent duplicate questions from being picked.
+
+To implement the quiz system, I created an array to store all the questions available in the game. Additionally, I designed a list specifically for holding unanswered questions, ensuring that duplicates are avoided when selecting questions.
+
+The array contains a comprehensive collection of questions that can be presented to the player during gameplay. On the other hand, the list is responsible for keeping track of questions that have not been answered yet. This prevents repetition and ensures a unique and engaging experience for the player.
+
+By utilizing both the array and the list, we can efficiently manage the selection of questions, track the player's progress, and ensure that each question is presented only once. This approach guarantees variety and avoids redundancy in the quiz, enhancing the overall gameplay experience.
 
 ```cs
 
@@ -16,7 +21,14 @@ public Question[] questions;
 
 
 ## Question, Answer & Explanation Text data
-then when the game starts i check if the list of unanswered questions is empty or not and fill it with the contents of the questions array if it is empty. Once this has been done i get the game to pick a random question from the list we just filled. when a question is being picked we also check if the chosen question is true or not and we also check for the corresponding explanation the game will display if the player answers incorrectly. we also set the text behind each button to correct or wrong depending on which answer is correct and which one isn't. the content we use in the array in list is something we get from the QuestionData class which uses the Questions class which uses JSON and is talked more about in the Feedback area below.
+
+At the beginning of the game, we perform a check to determine whether the list of unanswered questions is empty. If it is empty, we fill it with the contents of the questions array. This ensures that there are available questions for the player to answer. Once this process is completed, we proceed to randomly select a question from the newly populated list.
+
+During the question selection process, we also verify the boolean value of the chosen question to determine if it is true or false. Additionally, we retrieve the corresponding explanation that the game will display if the player answers incorrectly. These elements contribute to providing informative feedback to the player.
+
+Furthermore, we dynamically set the text displayed behind each answer button to indicate whether it is the correct or wrong choice. This allows for clear visual distinction between the options and aids the player in making their selection.
+
+To achieve this functionality, we utilize the content stored in the array within the list, which is obtained from the QuestionData class. The QuestionData class leverages the Questions class and incorporates JSON for efficient data handling. For more detailed information on this implementation, please refer to the Feedback header below.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/1bae5cb7-c52a-4f48-91b9-2bc0cdd8b4ca)
 
@@ -110,7 +122,14 @@ void SetCurrentQuestion()
 ```
 
 ## Answering
-For answering the questions we use the data we got when a question was chose to check which answer is the correct one, when a correct or incorrect answer is chosen we activate the corresponding animation which reveals to the player whether they got it correct or not. if the answer is correct we award the player a point and start the transition coroutine. If the player answers incorrectly they get a popup which contains an explanation for why the answer they chose was wrong, when this happens we only move on to the next question once the player has closed the popup which gives the player time to read the explanation. 
+
+To handle the process of answering questions in our game, we utilize the data obtained when a question is selected. This data allows us to determine the correct answer. When the player chooses an answer, we compare it with the correct option and proceed accordingly.
+
+Upon selecting an answer, we activate the corresponding animation, providing immediate visual feedback to the player. This animation reveals whether the chosen answer is correct or incorrect. If the answer is correct, we award the player a point and initiate the transition coroutine, smoothly transitioning to the next question.
+
+However, if the player answers incorrectly, we present a popup that offers an explanation for why the chosen answer was wrong. This popup ensures that the player has a chance to understand the mistake. In this case, we delay moving on to the next question until the player closes the popup. This pause allows the player sufficient time to read and comprehend the explanation provided.
+
+By incorporating these elements into the game mechanics, we enhance the learning experience for the player, providing immediate feedback on their performance while offering educational insights for incorrect answers.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/ce85ee5d-1586-4d13-baf2-8dca33bbcb5b)
 
@@ -198,6 +217,13 @@ public void UserSelectTrue()
 
 
 ## Win & Lose
+In our game, when the player accumulates enough points by answering questions correctly, we trigger the "win" function. This function activates the "win" game object, which includes a visually appealing background displaying the message "You Win," accompanied by a button allowing the player to return to the main menu.
+
+Similarly, if the player fails to accumulate enough points before the time runs out, we handle the situation in a similar manner. The "lose" function is activated, leading to the display of the "lose" game object, featuring a background that conveys the message "You Lose." Additionally, it includes a button enabling the player to return to the main menu.
+
+These mechanisms provide clear feedback to the player based on their performance, creating a satisfying experience and encouraging them to strive for success in the game.
+
+
 ```cs
 
 private void Update()
@@ -219,8 +245,23 @@ private void Update()
 
 ```
 
+
+```cs
+ public void Win()
+    {
+        win.SetActive(true);
+        Debug.Log("gewonnen");
+    }
+
+    public void Lose()
+    {
+        lose.SetActive(true);
+    }
+
+```
+
 # polish
-For polish we decided to change the text data to use JSON for ease of use and it allows for longer term maintenance by allowing the player to add their own questions.
+To enhance our polish, we made the decision to transition our text data to JSON format. This change offers several benefits, including improved usability and long-term maintenance. By adopting JSON, we empower players to contribute their own questions, fostering a more engaging experience. This idea was inspired by the knowledge I gained during my internship, as well as my personal frustration with the tedious task of manually setting each question in the Unity editor.
 
 
 ```cs
@@ -250,7 +291,7 @@ public class Question
 ```
 
 
-snippet of the JSON, there is more but this is enough to make it clear what it does
+Here is a snippet of the JSON data, providing a clear understanding of its functionality. Please note that there is more to it, but this excerpt should suffice:
 ```JSON
 {
 	
@@ -269,3 +310,5 @@ snippet of the JSON, there is more but this is enough to make it clear what it d
 }
 
 ```
+
+This snippet showcases the structure of the JSON data, featuring multiple questions with their respective IDs, texts, answer options, and correct options. It provides a foundation for a more comprehensive JSON file, facilitating the implementation and customization of questions within the game.
