@@ -201,15 +201,27 @@ The player had difficulty assessing their progress in the game and expressed fru
 >tester has played 1.0.0 and 1.4.3 before
 
 
+When the player encountered the controls page at the start of the game, they expressed appreciation for its inclusion, as it ensured that players would see the controls. The main menu was clear to the player, and no specific remarks were made about it.
+
+Once in the game, the player was pleased to find the addition of a hider panel that focused their attention on the main monitor where the game started. This feature was particularly enjoyed because it was a request made by the player. As the core quiz gameplay remained unchanged, the player had no difficulties answering questions. They appreciated being able to take their time to scroll through and read the explanations provided for incorrect answers. Additionally, the player liked having visibility on the number of correct answers and the remaining questions. However, they required guidance to find the in-game pause menu, later acknowledging that they had not read the controls page thoroughly despite having sufficient time to do so.
+
+
 
 Positive Feedback:
 
-* 
+* we listened to their feedback from previous test
+* like how controls page was shown immediately upon starting the game
+* liked the new hiders which made her focus on the important monitor
 
  
 Negative Feedback:
 
-* 
+* Didn't like they were unable to skip the intro call explaining what to do.
 
 conclusion: 
+Overall, these observations suggest that the inclusion of the controls page and the hider panel positively impacted the player's experience. Encouraging players to familiarize themselves with the controls and providing clear visual cues enhanced their engagement with the game.
 
+* Overall, the inclusion of the controls page and the hider panel had a positive impact on the player's experience, enhancing engagement and clarity.
+* Taking into account player feedback and implementing requested features contributed to a more enjoyable gameplay experience.
+ 
+Addressing the negative feedback by considering alternative options for the introductory call or providing the ability to skip it may further enhance the player experience.
