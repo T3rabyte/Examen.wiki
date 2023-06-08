@@ -4,6 +4,8 @@ This system is the basis for our core game mechanics. We decided on a quiz style
 # Quiz system
 After deciding to make a quiz style game I started doing research on how to achieve this, i quickly found a tutorial that would give me the framework I needed.
 
+
+## array & list
 For the quiz system i made an array that would contain all of the questions, i also made a list that would contain questions that had not been answered yet to prevent duplicate questions from being picked.
 
 ```cs
@@ -13,7 +15,7 @@ public Question[] questions;
 ```
 
 
-
+##Question, Answer & Explanation Text data
 then when the game starts i check if the list of unanswered questions is empty or not and fill it with the contents of the questions array if it is empty. Once this has been done i get the game to pick a random question from the list we just filled. when a question is being picked we also check if the chosen question is true or not and we also check for the corresponding explanation the game will display if the player answers incorrectly. we also set the text behind each button to correct or wrong depending on which answer is correct and which one isn't. the content we use in the array in list is something we get from the QuestionData class which uses the Questions class which uses JSON and is talked more about in the Feedback area below.
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/1bae5cb7-c52a-4f48-91b9-2bc0cdd8b4ca)
