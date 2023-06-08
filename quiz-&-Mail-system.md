@@ -29,7 +29,7 @@ public class QuestionData
 
 ```
 
-snippet of the JSON, there is more but this is enough to make it clear what it does
+### Snippet of the JSON, there is more but this is enough to make it clear what it does
 ```JSON
 {
 	
@@ -110,7 +110,7 @@ void SetCurrentQuestion()
 ```
 
 ## Answering
-For answering the questions we use the data we got when a question was chose to check which answer is the correct one, when a correct or incorrect answer is chosen we activate the corresponding animation which reveals to the player whether they got it correct or not. if the answer is correct we award the player a point and start the transition coroutine 
+For answering the questions we use the data we got when a question was chose to check which answer is the correct one, when a correct or incorrect answer is chosen we activate the corresponding animation which reveals to the player whether they got it correct or not. if the answer is correct we award the player a point and start the transition coroutine. If the player answers incorrectly they get a popup which contains an explanation for why the answer they chose was wrong, when this happens we only move on to the next question once the player has closed the popup which gives the player time to read the explanation. 
 
 ![image](https://github.com/T3rabyte/Examen/assets/58071327/ce85ee5d-1586-4d13-baf2-8dca33bbcb5b)
 
@@ -197,7 +197,27 @@ public void UserSelectTrue()
 ```
 
 
+## Win & Lose
+```cs
 
+private void Update()
+    {
+        //handles the conditions that have to be met to activate a win or a lose
+        if (correctAnswers >= 15)
+        {
+            Win();
+            networkVarManager.gameFinished = true;
+            networkVarManager.ShowScreenServerRpc();
+            
+        }
+        else if (timer.TimeLeft <= 0f && correctAnswers <= 14)
+        {
+            Lose();
+            networkVarManager.ShowScreenServerRpc();
+            
+        }
+
+```
 
 # polish
 For polish we decided to change the text data to use JSON for ease of use and it allows for longer term maintenance by allowing the player to add their own questions.
