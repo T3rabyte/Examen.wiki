@@ -290,24 +290,6 @@ In order to fix this, our developer Miguel Heijmans decided to overhaul the syst
 
 
 # Sprint Review
-### Sprint 1 Review :
-
-summ
-
-Positive Feedback: 
-* .
-* .
-* .
-* .
-
-negative feedback:
-* .
-* .
-* .
-* .
-
-
-aftw
 
 ### Sprint 2 Review:
 
@@ -330,25 +312,3 @@ Questions:
 - zijn er meer manieren van kennis krijgen?
 
 De klant vond het level design zeer leuk maar qua gameplay vonden ze het iets te veel zonder uitleg en wouden meer namen van verschillende afkomsten zodat iedereen zich gerepresenteerd voelt. klant had interesse in zelf stemmen in te spreken en was voor dit van disndag tot donderdag de week na deze sprint review beschikbaar
-
-### Sprint 3 Review:
-
-summ
-
-Positive Feedback:
-* .
-* .
-* .
-* .
-
-
-
-Negative Feedback:
-* .
-* .
-* .
-* .
-
-
-
-aftw
