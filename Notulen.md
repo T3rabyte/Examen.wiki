@@ -155,6 +155,33 @@ Om de gebruikerservaring te verbeteren, stellen we voor om een skip-knop op te n
 Tot slot hebben onze retrospectieve punten voor verbetering in zowel onze werkwijze als het product naar voren gebracht. Door de voorgestelde oplossingen op te nemen, zoals de skip-knop, diagram pop-up, interactieve zelfstudie en objectmarkering, kunnen we de gebruikerservaring verbeteren en duidelijkheidsproblemen verminderen. Bovendien zullen het verfijnen van onze communicatiepraktijken, het verduidelijken van rollen en verantwoordelijkheden en het implementeren van stand-down, en duidelijke stand up meetings bijdragen aan een efficiënter en productiever ontwikkelingsproces. Door deze verbeteringen streven we ernaar een meer gepolished en gebruiksvriendelijker product te leveren.
 
 
+## Sprint 3 Retrospective
+
+### Wat ging er goed?
+
+* Miguel: ik vond dat de communicatie en samenwerking een stuk beter gingen. dit was vooral te danken aan de serieuse stand ups en stand downs
+* teun: De samenwerking ging een stuk beter, we spraken elkaar vaker. Ook zijn we verder gekomen dan in de vorige sprint
+
+
+### Wat ging er minder goed?
+
+* Miguel: alhoewel we goede deadlines hadden gezet vind ik dat we er toch iets beter er aan moeten houden omdat alles wat we af wouden hebben af was begon het een beetje dichtbij last minute te komen.
+
+Teun: ik denk dat er niet iets groots is wat we beter konden doen, we hadden een doel gezet voor de sprint. Die hebben we gehaald zonder problemen.
+
+### Wat gaan we voortaan anders doen?
+
+* Miguel: beter houden aan de deadlines
+
+* teun: ik zou niks anders doen
+
+Conclusion:
+
+Uit de retrospective kunnen we concluderen dat er positieve veranderingen hebben plaatsgevonden in de teamdynamiek en samenwerking. Miguel merkt op dat de communicatie en samenwerking aanzienlijk zijn verbeterd, voornamelijk dankzij serieuzere stand-ups en stand-downs. Teun bevestigt dit door te benadrukken dat ze verder zijn gekomen dan in de vorige sprint en dat ze hun doelen zonder problemen hebben behaald. Echter, er is ruimte voor verbetering met betrekking tot het naleven van deadlines, aangezien Miguel opmerkt dat ze beter moeten zorgen dat ze zich eraan houden om te voorkomen dat het werk te dichtbij het laatste moment komt. Over het algemeen is het belangrijk om de positieve aspecten van verbeterde communicatie en samenwerking te behouden, terwijl er tegelijkertijd aandacht wordt besteed aan het strenger naleven van deadlines om efficiëntie en tijdigheid te waarborgen.
+
+
+
+
 # Sprint Presentations
 Sprint Review 1:
 https://docs.google.com/presentation/d/1J_ShBvDx5Wcr6idlFak9AhxxkgLu3JBb/edit?usp=sharing&ouid=106659659565576633921&rtpof=true&sd=true
