@@ -231,7 +231,7 @@ Addressing the negative feedback by considering alternative options for the intr
 
 ## User Test by Teun
 - Name tester: Tom
-- Date: 9-06-2023, 18:48
+- Date: 8-06-2023, 18:48
 - Version: 1.4.9
 
 >tester had not seen any previous versions
